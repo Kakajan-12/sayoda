@@ -124,7 +124,7 @@ export default async function Footer() {
           </div>
 
           <div className="footerForCenters">
-            <h5 className="forH5">{t("usefulTitle")}</h5>
+            <h5 className="min-h-8 text-xl font-semibold lg:min-h-14">{t("usefulTitle")}</h5>
             {usefulLinks.map((href, i) => (
               <Link
                 className={linkClass}
@@ -138,7 +138,7 @@ export default async function Footer() {
           </div>
 
           <div className="footerForCenters">
-            <h5 className="forH5">{t("destinationsTitle")}</h5>
+            <h5 className="min-h-8 text-xl font-semibold lg:min-h-14">{t("destinationsTitle")}</h5>
             {/* Ведём на страницу страны, а не на отфильтрованный список
                 туров: заголовок блока обещает направление, и человек ждёт
                 рассказ о стране, а не выборку из каталога. */}
@@ -155,7 +155,7 @@ export default async function Footer() {
           </div>
 
           <div className="footerForCenters">
-            <h5 className="forH5">{t("ourTitle")}</h5>
+            <h5 className="min-h-8 text-xl font-semibold lg:min-h-14">{t("ourTitle")}</h5>
             {serviceLinks.map((href, i) => (
               <Link
                 className={linkClass}
