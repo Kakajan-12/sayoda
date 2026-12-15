@@ -2,7 +2,7 @@
 
 import { useSelector } from "react-redux";
 import { RootState } from "@/store/store";
-import { BodyFont, HeadingFont } from "@/components/ui/Fonts";
+import { BodyFont, HeadingCyrillicFont, HeadingFont } from "@/components/ui/Fonts";
 
 /**
  * Здесь же задаётся базовая типографика документа.
@@ -14,6 +14,8 @@ import { BodyFont, HeadingFont } from "@/components/ui/Fonts";
  *
  * Классы .variable объявляют --font-heading и --font-body, без них утилиты
  * font-heading / font-body из Tailwind не к чему было бы привязать.
+ * HeadingCyrillicFont.variable нужен ради его @font-face: заголовки
+ * ссылаются на Montserrat по имени, из списка запасных шрифтов Poppins.
  */
 export default function BodyWrapper({
   children,
@@ -24,7 +26,7 @@ export default function BodyWrapper({
 
   return (
     <body
-      className={`antialiased ${HeadingFont.variable} ${BodyFont.variable} ${BodyFont.className} ${booleon ? "overflow-hidden" : ""}`}
+      className={`antialiased ${HeadingFont.variable} ${HeadingCyrillicFont.variable} ${BodyFont.variable} ${BodyFont.className} ${booleon ? "overflow-hidden" : ""}`}
     >
       {children}
     </body>
