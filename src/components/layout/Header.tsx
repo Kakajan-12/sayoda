@@ -7,7 +7,19 @@ import Image from "next/image";
 // ссылка /tours проходила через редирект middleware, и на непрогретом
 // маршруте страница открывалась не с верха, а на прежней позиции прокрутки.
 import { Link } from "@/i18n/navigation";
-import Logo from "../../../public/headerIcon.svg";
+/*
+ * Логотип — PNG, а не прежний headerIcon.svg.
+ *
+ * Тот «SVG» был обёрткой над вшитой PNG 769×344, где сам знак занимал
+ * 568×155, а остальное — прозрачные поля. В блоке 192×80 логотип выходил
+ * размером примерно 140×36, и уменьшала его не нормальная выборка
+ * картинки, а заливка SVG-узором — без сглаживания, так что мелкое
+ * «TRAVEL» рассыпалось. Здесь тот же знак без полей: next/image нарезает
+ * его под плотность экрана и уменьшает качественно.
+ *
+ * Чёткости на любом увеличении даст только настоящий вектор от дизайнера.
+ */
+import Logo from "../../../public/logo-sayoda.png";
 import { usePathname, useRouter } from "next/navigation";
 import HeaderDrawer from "./HeaderDrawer";
 import { useDispatch, useSelector } from "react-redux";
@@ -363,11 +375,14 @@ export default function Header({ countries = [] }: { countries?: HeaderCountry[]
         <div className="container mx-auto px-4">
           <div className="flex justify-between items-center relative py-2">
             {/* LOGO */}
-            <Link href="/" className="">
+            {/* Высота ссылки — прежние 64/80 px: от высоты шапки
+                отсчитываются липкая панель тура и отступы якорей. */}
+            <Link href="/" className="flex h-16 items-center sm:h-20">
               <Image
-                className="sm:w-48 sm:h-20 w-36 h-16"
+                className="h-10 w-auto sm:h-12"
                 alt="Sayoda Travel — tour operator in Turkmenistan"
                 src={Logo}
+                sizes="(min-width: 640px) 176px, 147px"
                 quality={IMAGE_QUALITY}
                 loading="eager"
                 priority

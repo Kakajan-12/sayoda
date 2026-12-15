@@ -1,17 +1,24 @@
-import ImageWithSkeleton from "@/components/ui/ImageWithSkeleton";
-import footerImage from "../../../public/image2.webp";
-
+/**
+ * Караван над футером — повторяющийся фриз.
+ *
+ * Прежде тут во всю ширину стояла image2.webp (5542×736). В самом файле
+ * правая половина каравана размыта, будто в пыли, а левая чёткая, и на
+ * широком экране это выглядело как испорченная картинка. Теперь берётся
+ * только чёткая часть (caravan.webp, вырезана из той же картинки) и
+ * повторяется по ширине: караван идёт непрерывно, а стык попадает в
+ * промежуток между фигурами.
+ *
+ * Фоном, а не <img>: у повторяющегося узора нет одного размера под
+ * srcset, а сам файл маленький — 20 КБ при высоте 320 px, с запасом для
+ * ретины на самой высокой полосе в 160 px. Картинка декоративная, поэтому
+ * aria-hidden: читалке экрана в ней нечего прочесть.
+ */
 const FooterImage = () => {
   return (
-    <div className="relative w-full bg-white">
-      <ImageWithSkeleton
-        src={footerImage}
-        alt="Ashgabat skyline"
-        className="w-full h-auto block"
-        sizes="100vw"
-        priority={false}
-      />
-    </div>
+    <div
+      aria-hidden="true"
+      className="h-20 w-full bg-white bg-[url('/caravan.webp')] bg-[length:auto_100%] bg-repeat-x bg-bottom sm:h-28 lg:h-40"
+    />
   );
 };
 

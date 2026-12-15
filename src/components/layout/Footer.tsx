@@ -1,12 +1,12 @@
 import React from "react";
 import Image from "next/image";
-// Тот же логотип, что в шапке. Прежний PNG нёс запечённый синий фон:
-// на новом бирюзовом подвале он проступал прямоугольником.
-import Logo from "../../../public/headerIcon.svg";
+// Тот же логотип, что в шапке, — почему PNG без полей, а не прежний
+// headerIcon.svg, сказано там.
+import Logo from "../../../public/logo-sayoda.png";
 import { getLocale, getTranslations } from "next-intl/server";
 import { SlArrowRight } from "react-icons/sl";
 import { Link } from "@/i18n/navigation";
-import { PoppinFont, QuicksandFont } from "@/components/ui/Fonts";
+import { BodyFont } from "@/components/ui/Fonts";
 import SocialIcons from "./SocialIcons";
 import TrackedContactLink from "@/components/contacts/TrackedContactLink";
 import { getContacts, telHref } from "@/lib/api/contacts";
@@ -40,8 +40,18 @@ import { IMAGE_QUALITY } from "@/components/ui/ImageWithSkeleton";
 const usefulLinks = ["/about", "/blog", "/contacts"];
 const serviceLinks = ["/tours", "/hotels", "/booking"];
 
-const linkClass = (font: string) =>
-  `footerLink hover:text-brick hover:translate-x-1 transition-all duration-300 ${font}`;
+const linkClass =
+  "footerLink hover:text-brick hover:translate-x-1 transition-all duration-300";
+
+/*
+ * Весь футер — одной гарнитурой, основной гарнитурой сайта.
+ *
+ * Раньше он был набран Poppins с вкраплениями Quicksand. В Poppins нет
+ * кириллицы, и на русской версии заголовки колонок и подписи «Адрес:»,
+ * «Телефон:», «Почта:» браузер подменял системным шрифтом: рядом стояли
+ * три разных шрифта, и футер выглядел сломанным. В Source Sans 3 есть и
+ * кириллица, и туркменские буквы — все три языка набраны одинаково.
+ */
 
 export default async function Footer() {
   const locale = await getLocale();
@@ -57,60 +67,55 @@ export default async function Footer() {
 
   return (
     <div
-      className={`w-full py-10 lg:py-16 bg-mainBlue ${PoppinFont.className} text-white`}
+      className={`w-full py-10 lg:py-16 bg-mainBlue ${BodyFont.className} text-white`}
     >
       <div className="container mx-auto px-4">
         <div className="grid sm:grid-cols-2 xl:grid-cols-4 lg:grid-cols-3 md:grid-cols-2 items-start gap-3 sm:gap-10 lg:gap-16">
-          <div className="flex flex-col gap-3">
+          <div className="flex flex-col gap-3 text-base">
             <Image
-              className="w-48 h-20"
+              className="mb-2 h-12 w-auto self-start"
               alt="Sayoda Travel"
               src={Logo}
+              sizes="176px"
               quality={IMAGE_QUALITY}
             />
 
-            <h5 className="font-semibold font-poppins">
-              {t("location")}:{" "}
-              <span className={`font-normal ${QuicksandFont.className}`}>
-                {contacts.address}
-              </span>
-            </h5>
+            {/* Абзацы, а не <h5>: это строки контактов, а не заголовки
+                разделов, и в оглавлении страницы им делать нечего. */}
+            <p>
+              <span className="font-semibold">{t("location")}:</span>{" "}
+              {contacts.address}
+            </p>
 
-            <h5 className="font-semibold font-poppins">
-              {t("phone")}:{" "}
+            <p>
+              <span className="font-semibold">{t("phone")}:</span>{" "}
               <TrackedContactLink
                 href={telHref(contacts.phone)}
                 event="phone_click"
-                className="hover:text-mainLight hover:translate-x-1 transition-all duration-300"
+                className="hover:text-mainLight transition-colors duration-300"
               >
-                <span className={`font-normal ${QuicksandFont.className}`}>
-                  {contacts.phone}
-                </span>
+                {contacts.phone}
               </TrackedContactLink>
-            </h5>
+            </p>
 
-            <h5 className="font-semibold font-poppins">
-              {t("email")}:{" "}
+            <p>
+              <span className="font-semibold">{t("email")}:</span>{" "}
               <TrackedContactLink
                 href={`mailto:${contacts.email}`}
                 event="email_click"
-                className="hover:text-mainLight hover:translate-x-1 transition-all duration-300"
+                className="break-all hover:text-mainLight transition-colors duration-300"
               >
-                <span className={`font-normal ${QuicksandFont.className}`}>
-                  {contacts.email}
-                </span>
+                {contacts.email}
               </TrackedContactLink>
-            </h5>
+            </p>
 
             {/* Реквизиты показываем только когда заказчик заполнил их
                 в админке — пустая строка «License:» доверия не добавляет. */}
             {settings.company_legal_name && (
-              <p className={`text-sm ${QuicksandFont.className}`}>
-                {settings.company_legal_name}
-              </p>
+              <p className="text-sm">{settings.company_legal_name}</p>
             )}
             {settings.license_number && (
-              <p className={`text-sm ${QuicksandFont.className}`}>
+              <p className="text-sm">
                 {t("license")}: {settings.license_number}
               </p>
             )}
@@ -122,7 +127,7 @@ export default async function Footer() {
             <h5 className="forH5">{t("usefulTitle")}</h5>
             {usefulLinks.map((href, i) => (
               <Link
-                className={linkClass(QuicksandFont.className)}
+                className={linkClass}
                 href={href}
                 key={href}
               >
@@ -139,7 +144,7 @@ export default async function Footer() {
                 рассказ о стране, а не выборку из каталога. */}
             {destinations.map((dest) => (
               <Link
-                className={linkClass(QuicksandFont.className)}
+                className={linkClass}
                 href={`/destinations/${dest.slug}`}
                 key={dest.slug}
               >
@@ -153,7 +158,7 @@ export default async function Footer() {
             <h5 className="forH5">{t("ourTitle")}</h5>
             {serviceLinks.map((href, i) => (
               <Link
-                className={linkClass(QuicksandFont.className)}
+                className={linkClass}
                 href={href}
                 key={href}
               >
@@ -167,32 +172,36 @@ export default async function Footer() {
         {/* Ссылка на политику обязана быть доступна с любой страницы:
             в баннере согласия она есть, но человек может вернуться к
             вопросу позже, когда баннера уже нет. */}
-        <div className="mt-10 border-t border-white/15 pt-5">
-          <Link
-            className={linkClass(QuicksandFont.className)}
-            href="/privacy"
-          >
-            <SlArrowRight className="w-3 h-3 text-brick" />
-            {t("privacyLink")}
-          </Link>
-        </div>
+        {/* Нижняя строка — одна: копирайт и политика слева, подпись
+            разработчика справа. Раньше политика и «Powered by» стояли
+            двумя отдельными строками по разным краям, и низ футера
+            выглядел недособранным. На телефоне строка складывается в
+            столбик. */}
+        <div className="mt-10 flex flex-col gap-3 border-t border-white/15 pt-5 text-sm text-white/80 sm:flex-row sm:items-center sm:justify-between">
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
+            <span>© {new Date().getFullYear()} Sayoda Travel</span>
+            <Link
+              className="hover:text-white underline-offset-4 hover:underline"
+              href="/privacy"
+            >
+              {t("privacyLink")}
+            </Link>
+          </div>
 
-        <div className="flex items-center w-full justify-end mt-6">
-          <p className="mr-2">Powered by</p>
-          <Image
-            src="/logo.svg"
-            alt="Hebent Tech"
-            width={30}
-            height={30}
-            quality={IMAGE_QUALITY}
-            className="w-5 h-auto"
-          />
           <a
             href="https://hebent.tech"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-sm md:text-base text-white pt-[1px]"
+            className="flex items-center gap-1.5 hover:text-white"
           >
+            Powered by
+            <Image
+              src="/logo.svg"
+              alt=""
+              width={29}
+              height={31}
+              className="h-4 w-auto"
+            />
             Hebent Tech
           </a>
         </div>
