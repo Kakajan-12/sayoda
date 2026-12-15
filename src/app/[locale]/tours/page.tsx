@@ -14,7 +14,9 @@ import {
   getToursPage,
 } from "@/lib/api/catalog";
 import { SITE_NAME, alternatesFor } from "@/lib/site";
-import { asIds, asPage, one, type Search } from "@/lib/searchParams";
+import { ogImage } from "@/lib/metadata";
+import { asDays, asIds, asPage, one, type Search } from "@/lib/searchParams";
+import DurationPills from "@/components/tours/DurationPills";
 
 // Литерал обязателен: конфиг сегмента разбирается статически.
 export const revalidate = 300;
@@ -49,6 +51,7 @@ export async function generateMetadata({
   const title = page > 1 ? `${t("tours.title")} — ${page}` : t("tours.title");
   const canonical =
     page > 1 ? `${alternates.canonical}?page=${page}` : alternates.canonical;
+  const image = ogImage("tours", t("tours.title"));
 
   return {
     title,
@@ -61,11 +64,13 @@ export async function generateMetadata({
       url: canonical,
       title,
       description: t("tours.description"),
+      images: [image],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description: t("tours.description"),
+      images: [image.url],
     },
   };
 }
@@ -94,6 +99,7 @@ export default async function ToursPage({
      * Длину режем: значение приходит из адреса.
      */
     q: one(search.q).slice(0, 100),
+    days: asDays(search.days),
   };
   const page = asPage(search.page);
 
@@ -111,6 +117,7 @@ export default async function ToursPage({
       destination: values.destination.join(","),
       popular: values.popular === "1",
       q: values.q,
+      days: values.days.join(","),
     }),
     getTourTypes(),
     getTourCategories(),
@@ -144,6 +151,21 @@ export default async function ToursPage({
       />
 
       <div className="container mx-auto py-2 px-5">
+        <div className="mb-6">
+          <DurationPills
+            active={values.days}
+            params={{
+              type: values.type.join(","),
+              cat: values.cat.join(","),
+              destination: values.destination.join(","),
+              popular: values.popular,
+              q: values.q,
+            }}
+            basePath="/tours"
+            locale={locale}
+          />
+        </div>
+
         {items.length ? (
           <TourCards tours={items} />
         ) : (
@@ -162,6 +184,7 @@ export default async function ToursPage({
           type: values.type.join(","),
           cat: values.cat.join(","),
           destination: values.destination.join(","),
+          days: values.days.join(","),
         }}
         label={filterLabels("filter")}
       />

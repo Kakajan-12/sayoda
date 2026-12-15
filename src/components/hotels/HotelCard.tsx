@@ -5,7 +5,13 @@ import ImageWithSkeleton from "@/components/ui/ImageWithSkeleton";
 import { useLocale, useTranslations } from "next-intl";
 import { PoppinFont, QuicksandFont } from "@/components/ui/Fonts";
 import { BASE_API_URL } from "@/i18n/api";
-import { getLocalizedHotelField, type Hotel } from "@/lib/api/hotels";
+import {
+  getLocalizedHotelField,
+  tripadvisorRating,
+  type Hotel,
+} from "@/lib/api/hotels";
+import { Link } from "@/i18n/navigation";
+import TripadvisorRating from "@/components/hotels/TripadvisorRating";
 import {
   MdFreeBreakfast,
   MdChildCare,
@@ -40,6 +46,9 @@ const HotelCard: React.FC<Props> = ({ hotel }) => {
   const name = getLocalizedHotelField(hotel, locale, "name");
   const city = getLocalizedHotelField(hotel, locale, "city");
   const address = getLocalizedHotelField(hotel, locale, "address");
+  // Страница отеля есть у всех, у кого есть адрес, — с миграции 026 у всех.
+  const href = hotel.slug ? `/hotels/${hotel.slug}` : null;
+  const rating = tripadvisorRating(hotel);
 
   /*
    * Звёзды рисуются только когда категория проставлена.
@@ -98,7 +107,13 @@ const HotelCard: React.FC<Props> = ({ hotel }) => {
           <h3
             className={`${PoppinFont.className} text-xl font-bold text-mainBlue`}
           >
-            {name}
+            {href ? (
+              <Link href={href} className="hover:text-tileLight hover:underline">
+                {name}
+              </Link>
+            ) : (
+              name
+            )}
           </h3>
           {stars && <span className="flex text-lg">{stars}</span>}
         </div>
@@ -110,9 +125,23 @@ const HotelCard: React.FC<Props> = ({ hotel }) => {
           {address || city}
         </p>
 
-        <span className="inline-flex w-fit items-center gap-1 rounded-sm bg-green-600 px-3 py-1 text-xs font-semibold text-white">
-          <MdVerifiedUser /> {t("safeStays")}
-        </span>
+        {rating !== null && (
+          <TripadvisorRating
+            rating={rating}
+            reviews={hotel.tripadvisor_reviews}
+            locale={locale}
+            ratingLabel={(value) => t("tripadvisorRating", { rating: value })}
+            reviewsLabel={(count) => t("tripadvisorReviews", { count })}
+          />
+        )}
+
+        {/* Плашка — утверждение про конкретный отель. Раньше она стояла у
+            всех безусловно; теперь её отмечает редактор, см. миграцию 028. */}
+        {Boolean(hotel.safe_stays) && (
+          <span className="inline-flex w-fit items-center gap-1 rounded-sm bg-green-600 px-3 py-1 text-xs font-semibold text-white">
+            <MdVerifiedUser aria-hidden /> {t("safeStays")}
+          </span>
+        )}
 
         {amenities.length > 0 && (
           <div className="mt-1 grid grid-cols-2 gap-x-6 gap-y-1 sm:grid-cols-2">
@@ -127,7 +156,15 @@ const HotelCard: React.FC<Props> = ({ hotel }) => {
           </div>
         )}
 
-        <p className="mt-auto text-xs italic text-gray-500">
+        {href && (
+          <Link
+            href={href}
+            className="mt-auto w-fit pt-1 text-sm font-semibold text-tileMid underline-offset-2 hover:underline"
+          >
+            {t("details")} <span aria-hidden>→</span>
+          </Link>
+        )}
+        <p className={`${href ? "" : "mt-auto "}text-xs italic text-gray-500`}>
           * {t("freeCancellation")}
         </p>
       </div>

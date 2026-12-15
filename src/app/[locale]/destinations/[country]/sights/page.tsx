@@ -50,6 +50,7 @@ export default async function SightsPage({
           вхождения в тексте. Это было последнее сопоставление по тексту. */}
       <DestinationSights
         destinationId={destination.id}
+        locale={locale}
         emptyLabel={t("noSights")}
       />
     </div>

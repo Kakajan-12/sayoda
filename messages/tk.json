@@ -131,7 +131,8 @@
     "testimonial": "Teswirler",
     "similar": "Meňzeş turlar",
     "highlights": "Turuň esasy artykmaçlyklary",
-    "tours": "Syýahatlar"
+    "tours": "Syýahatlar",
+    "video": "Wideo"
   },
   "Header": {
     "main": "Baş sahypa",
@@ -208,7 +209,11 @@
     "close": "Ýap",
     "group-type": "Syýahatyň görnüşi",
     "group-category": "Format",
-    "group-location": "Ýurt"
+    "group-location": "Ýurt",
+    "duration": "Dowamlylygy",
+    "days_1_5": "1–5 gün",
+    "days_6_10": "6–10 gün",
+    "days_11": "11+ gün"
   },
   "Explore": {
     "title": "Merkezi Aziýanyň ýüregini derňäň",
@@ -248,12 +253,11 @@
     "departureDate": "Ugramak senesi",
     "chooseDeparture": "Ugramak senesini saýlaň, biz ýerleriň barlygyny tassyklarys",
     "showMap": "Kartany görkez",
-    "showMapNote": "Karta Google serwerinden ýüklener"
+    "showMapNote": "Karta Google serwerinden ýüklener",
+    "groupSize": "Toparyň sany",
+    "showVideo": "Wideony görmek",
+    "showVideoNote": "Wideo YouTube-dan ýüklener"
   },
-  "Include": [
-    "Goşuldy",
-    "Goşulmaýar"
-  ],
   "About": {
     "title": "Sayoda Travel — Aşgabatdaky syýahat operatory",
     "text": "Sayoda Travel — Aşgabatda ýerleşýän, ygtyýarnamaly içerki syýahatçylyk operatory. Biz çakylyknamany we wiza goldawyny taýýarlaýarys, gid, ulag we myhmanhana bilen üpjün edýäris hem-de ugurlary özümiz alyp barýarys: Derweze gaz krateri, gadymy Merw, Nusaý, Köneürgenç, Ýangygala jülgesi. Özbegistan, Gazagystan, Gyrgyzystan we Täjigistan boýunça turlar Merkezi Aziýany has köp görmek islänler üçin şol bir syýahaty dowam etdirýär.",
@@ -457,7 +461,16 @@
     "travelTax": "Syýahat salgydy",
     "bookNow": "Bron etmek",
     "loading": "Myhmanhanalar ýüklenýär...",
-    "notFound": "Myhmanhana tapylmady"
+    "notFound": "Myhmanhana tapylmady",
+    "tripadvisorRating": "TripAdvisor-da 5-den {rating}",
+    "tripadvisorReviews": "{count} syn",
+    "readReviews": "TripAdvisor-daky synlar",
+    "details": "Myhmanhana barada giňişleýin",
+    "amenitiesTitle": "Amatlyklar",
+    "askAbout": "Otaglar barada soramak",
+    "allIn": "Ähli myhmanhanalar: {country}",
+    "photos": "Myhmanhananyň suratlary",
+    "metaFallback": "{name}, {city}: amatlyklar, bahasyna girýän hyzmatlar, Sayoda Travel arkaly bron etmek."
   },
   "Destinations": {
     "tabGeneral": "Umumy maglumat",
@@ -468,7 +481,9 @@
     "days": "gün",
     "viewTour": "Doly görmek",
     "noTours": "Bu ugur boýunça häzirlikçe syýahat ýok.",
-    "noSights": "Häzirlikçe makala ýok."
+    "noSights": "Häzirlikçe makala ýok.",
+    "allSights": "Ähli görmeli ýerler",
+    "otherSights": "Ýurt barada beýleki makalalar"
   },
   "Consent": {
     "title": "Cookie faýllaryna razylyk",
@@ -528,5 +543,22 @@
     "nothingHint": "Klawiaturany barlaň we gysgarak söz synanyşyň — ýa-da barymyza serediň:",
     "goTours": "Ähli syýahatlar",
     "goBlog": "Ähli makalalar"
+  },
+  "TourBadge": {
+    "bestseller": "Iň köp satylýan",
+    "best_price": "Iň amatly baha",
+    "new": "Täze"
+  },
+  "Team": {
+    "title": "Biziň toparymyz",
+    "intro": "Ugruňyzy taýýarlaýan, çakylyk hatyny resmileşdirýän we sizi Aşgabatda garşylaýan adamlar.",
+    "viewProfile": "Profil",
+    "close": "Ýapmak",
+    "languages": "Diller",
+    "experience": "Iş tejribesi",
+    "years": "{count} ýyl",
+    "homeTitle": "Siziň bilen kim syýahat eder",
+    "homeText": "Aşgabatdan ýerli topar: gidler, menejerler we wiza hünärmenleri. Gürrüň berýän ugurlarymyzy özümiz alyp barýarys.",
+    "homeLink": "Ähli topar"
   }
 }

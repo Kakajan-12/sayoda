@@ -11,11 +11,13 @@ import PriceGuide from "@/components/home/PriceGuide";
 import TrustStrip from "@/components/home/TrustStrip";
 import VisaTeaser from "@/components/home/VisaTeaser";
 import HowToWork from "@/components/about/HowToWork";
+import HomeTeam from "@/components/home/HomeTeam";
 import Testimonials from "@/components/about/Testimonials";
 import WhyChoose from "@/components/about/WhyChoose";
 import { Link } from "@/i18n/navigation";
 import { PoppinFont, QuicksandFont } from "@/components/ui/Fonts";
 import { SITE_NAME, alternatesFor } from "@/lib/site";
+import { ogImage } from "@/lib/metadata";
 import { getBlogs, getTours } from "@/lib/api/catalog";
 import { bannerField, bannerImage, getBanner } from "@/lib/api/banner";
 import { destField, destImage, getDestinations } from "@/lib/api/destinations";
@@ -49,6 +51,13 @@ export async function generateMetadata({
       url: alternates.canonical,
       title: t("home.title"),
       description: t("home.description"),
+      images: [ogImage("home", t("home.title"))],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: t("home.title"),
+      description: t("home.description"),
+      images: [ogImage("home", t("home.title")).url],
     },
   };
 }
@@ -198,6 +207,9 @@ export default async function Home({
       <PriceGuide tours={tours} locale={locale} />
       <WhyChoose />
       <HowToWork />
+      {/* Лица команды сразу после «как мы работаем»: кто именно всё это
+          делает. Без опубликованных карточек блока нет. */}
+      <HomeTeam locale={locale} />
       <VisaTeaser locale={locale} />
       <Testimonials />
       <BlogsCards blogs={blogs} />

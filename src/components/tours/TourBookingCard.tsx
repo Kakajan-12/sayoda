@@ -4,9 +4,9 @@ import React from "react";
 import { FaWhatsapp } from "react-icons/fa6";
 import { MdOutlineAccessTime } from "react-icons/md";
 import { useTranslations } from "next-intl";
-import { useRouter } from "next/navigation";
 import { PoppinFont } from "@/components/ui/Fonts";
 import { trackEvent } from "@/lib/analytics";
+import InquiryLink from "@/components/tours/InquiryLink";
 
 /**
  * Карточка брони — рядом с главной фотографией тура.
@@ -36,20 +36,6 @@ export default function TourBookingCard({
   const t = useTranslations("TourPerPage");
   const tb = useTranslations("Booking");
   const tc = useTranslations("Contact");
-  const router = useRouter();
-  const [isNavigating, setIsNavigating] = React.useState(false);
-
-  const handleBooking = () => {
-    setIsNavigating(true);
-    trackEvent("booking_start", {
-      tour_id: tourId,
-      tour_name: tourTitle,
-      placement: "tour_sidebar",
-    });
-    router.push(
-      `/booking?tourId=${tourId}&tourTitle=${encodeURIComponent(tourTitle)}`,
-    );
-  };
 
   return (
     <div className="rounded-2xl bg-white p-5 ring-1 ring-sand shadow-xs">
@@ -73,21 +59,17 @@ export default function TourBookingCard({
       </div>
 
       <div className="mt-4 flex flex-col gap-3">
-        <button
-          type="button"
-          disabled={isNavigating}
-          onClick={handleBooking}
-          className="w-full rounded-xl bg-brick px-4 py-3.5 text-lg font-semibold text-white transition hover:bg-brickDark disabled:cursor-wait disabled:opacity-70"
+        {/* Заявка открывается окном поверх тура, а не отдельной страницей:
+            программа и цена остаются перед глазами. Событие начала заявки
+            для аналитики шлёт само окно, см. TourInquiryDialog. */}
+        <InquiryLink
+          tourId={tourId}
+          tourTitle={tourTitle}
+          placement="tour_sidebar"
+          className="block w-full rounded-xl bg-brick px-4 py-3.5 text-center text-lg font-semibold text-white transition hover:bg-brickDark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tileLight"
         >
-          {isNavigating ? (
-            <span className="inline-flex items-center justify-center gap-2">
-              <span className="h-5 w-5 animate-spin rounded-full border-2 border-white/30 border-t-white" />
-              {tb("bookings")}
-            </span>
-          ) : (
-            tb("bookings")
-          )}
-        </button>
+          {tb("bookings")}
+        </InquiryLink>
 
         {whatsappHref && (
           <a

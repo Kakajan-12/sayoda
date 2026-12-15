@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getBlogs, getTours } from "@/lib/api/catalog";
 import { getDestinations } from "@/lib/api/destinations";
+import { getHotels, hotelDescription } from "@/lib/api/hotels";
 import { defaultLocale, locales, localizedUrl } from "@/lib/site";
 
 export const revalidate = 3600;
@@ -24,10 +25,11 @@ function entry(
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Страны берутся из админки: добавленная там страна должна попадать
   // в sitemap без правки кода.
-  const [tours, blogs, destinations] = await Promise.all([
+  const [tours, blogs, destinations, hotels] = await Promise.all([
     getTours(),
     getBlogs(),
     getDestinations(),
+    getHotels(),
   ]);
 
   const staticPaths: Array<[string, number]> = [
@@ -59,6 +61,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...tours
       .filter((t) => Boolean(t.slug))
       .map((t) => entry(`tours/${t.slug}`, { priority: 0.8 })),
+    /*
+     * Страницы отелей — только с описанием на основном языке. Без него
+     * страница закрыта от поисковиков (noindex), и звать на неё робота
+     * картой сайта значило бы противоречить самим себе.
+     */
+    ...hotels
+      .filter((h) => h.slug && hotelDescription(h, defaultLocale))
+      .map((h) => entry(`hotels/${h.slug}`, { priority: 0.4 })),
     ...blogs
       .filter((b) => Boolean(b.slug))
       .map((b) =>

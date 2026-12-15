@@ -13,6 +13,7 @@ import {
   localizedField,
   mediaUrl,
   type Tour,
+  type TourBadge,
 } from "@/lib/api/catalog";
 
 /**
@@ -48,10 +49,22 @@ const plainText = (html: string) =>
     .replace(/\s+/g, " ")
     .trim();
 
+/**
+ * Цвет метки по её смыслу. «Хит» — тёплый акцент сайта, «Лучшая цена» —
+ * основной бирюзовый, «Новинка» — светлый: метки различаются с первого
+ * взгляда, а не только по надписи.
+ */
+const BADGE_CLASS: Record<TourBadge, string> = {
+  bestseller: "bg-brick text-white",
+  best_price: "bg-tile text-white",
+  new: "bg-white text-tile ring-1 ring-tileLight",
+};
+
 const TourCards: React.FC<Props> = ({ tours }) => {
   const locale = useLocale();
   const t = useTranslations("TourPerPage");
   const tc = useTranslations("Common");
+  const tb = useTranslations("TourBadge");
 
   // Запись без слага пропускаем: ссылка на неё вела бы на /tours/undefined.
   const published = tours.filter((tour) => Boolean(tour.slug));
@@ -94,6 +107,17 @@ const TourCards: React.FC<Props> = ({ tours }) => {
                 <span className="absolute bottom-3 left-3 flex items-center gap-1 text-sm font-semibold text-white drop-shadow-sm">
                   <IoLocationSharp className="h-4 w-4 shrink-0" />
                   {country}
+                </span>
+              )}
+
+              {/* Метка ставится в админке по одной на тур. Поле popular
+                  для неё не годится: оно стоит у девяти туров из двенадцати,
+                  и метка на почти каждой карточке ничего бы не выделяла. */}
+              {tour.badge && tour.badge in BADGE_CLASS && (
+                <span
+                  className={`absolute top-3 left-3 rounded-full px-3 py-1 text-xs font-bold uppercase tracking-wide shadow-xs ${BADGE_CLASS[tour.badge]}`}
+                >
+                  {tb(tour.badge)}
                 </span>
               )}
 

@@ -16,6 +16,8 @@ import {
   FaBowlFood,
   FaLeaf,
   FaCircleQuestion,
+  FaLocationDot,
+  FaBookOpen,
 } from "react-icons/fa6";
 
 const iconMap: Record<string, React.ReactNode> = {
@@ -33,6 +35,9 @@ const iconMap: Record<string, React.ReactNode> = {
   globe: <FaGlobe className="w-4 h-4 shrink-0" />,
   border: <FaRoute className="w-4 h-4 shrink-0" />,
   faq: <FaCircleQuestion className="w-4 h-4 shrink-0" />,
+  // Вкладка «Достопримечательности»: регионы и статьи без региона.
+  region: <FaLocationDot className="w-4 h-4 shrink-0" />,
+  other: <FaBookOpen className="w-4 h-4 shrink-0" />,
 };
 
 export type SidebarLink = {

@@ -21,6 +21,13 @@ import { BASE_API_URL } from "@/i18n/api";
  */
 export const CATALOG_REVALIDATE = 300;
 
+/**
+ * Метки карточки. Список тот же, что проверяет бэкенд: неизвестное
+ * значение он не сохранит, а сайт — не покажет.
+ */
+export const TOUR_BADGES = ["bestseller", "best_price", "new"] as const;
+export type TourBadge = (typeof TOUR_BADGES)[number];
+
 export interface Tour {
   id: number;
   /** Адрес страницы. Заполнен у всех записей миграцией 007. */
@@ -59,6 +66,12 @@ export interface Tour {
   seo_title_tk?: string | null;
   seo_title_en?: string | null;
   seo_title_ru?: string | null;
+  /** Размер группы: «1–12», «до 8», «по запросу». Пусто — не показываем. */
+  group_size?: string | null;
+  /** Метка карточки в каталоге. null — без метки. */
+  badge?: TourBadge | null;
+  /** Ссылка на ролик YouTube, как её вставил редактор. */
+  video_url?: string | null;
   tour_type_id: number;
   tour_cat_id: number;
   location_id: number;
@@ -110,6 +123,12 @@ export interface Blog {
    * соседней страны в одном абзаце затаскивало статью на чужую.
    */
   destination_id: number | null;
+  /**
+   * Регион страны — велаят, где находится место (миграция 027). По нему
+   * статьи группируются на вкладке «Достопримечательности». null — статья
+   * не про конкретное место: ковроделие, кухня.
+   */
+  region_id?: number | null;
 }
 
 export interface TaxonomyItem {
@@ -155,6 +174,8 @@ export interface ToursQuery {
   popular?: boolean | null;
   /** Поиск по словам: заголовки, тексты и города на всех трёх языках. */
   q?: string;
+  /** Диапазоны длительности через запятую: «1-5,11-». */
+  days?: string;
 }
 
 function toQuery(params: Record<string, string | number | undefined | null>) {
@@ -200,6 +221,7 @@ export function getToursPage({
   destination,
   popular,
   q,
+  days,
 }: ToursQuery = {}): Promise<Page<Tour>> {
   return getPage<Tour>(
     `/api/tours${toQuery({
@@ -211,6 +233,7 @@ export function getToursPage({
       // popular хранится числом: true → 1, а false означает «не отбирать»
       popular: popular ? 1 : undefined,
       q,
+      days,
     })}`,
   );
 }

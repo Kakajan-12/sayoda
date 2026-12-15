@@ -38,5 +38,4 @@ export const BodyFont = Source_Sans_3({
  */
 export const PoppinFont = HeadingFont;
 export const ComfortaFont = HeadingFont; // была в шапке и заголовках
-export const MontserratFont = HeadingFont; // была на числах и ценах
 export const QuicksandFont = BodyFont; // была в основном тексте

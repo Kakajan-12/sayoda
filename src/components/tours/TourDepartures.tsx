@@ -1,6 +1,6 @@
 import React from "react";
 import { getTranslations } from "next-intl/server";
-import { Link } from "@/i18n/navigation";
+import InquiryLink from "@/components/tours/InquiryLink";
 import { PoppinFont } from "@/components/ui/Fonts";
 import type { Departure } from "@/lib/api/catalog";
 
@@ -169,14 +169,16 @@ export default async function TourDepartures({
                       </span>
 
                       {bookable ? (
-                        <Link
-                          href={`/booking?tourId=${tourId}&tourTitle=${encodeURIComponent(
-                            tourTitle,
-                          )}&date=${departure.start_date}`}
+                        // Окно заявки с уже подставленной датой этого выезда.
+                        <InquiryLink
+                          tourId={tourId}
+                          tourTitle={tourTitle}
+                          date={departure.start_date}
+                          placement="tour_departures"
                           className="rounded-lg bg-brick px-5 py-2.5 font-semibold text-white transition hover:bg-brickDark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tileLight"
                         >
                           {tb("bookings")}
-                        </Link>
+                        </InquiryLink>
                       ) : (
                         // Место кнопки не схлопываем: иначе цены в соседних
                         // строках стояли бы на разной высоте.

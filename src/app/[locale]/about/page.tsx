@@ -6,6 +6,7 @@ import Services from "@/components/about/Services";
 import WhyLocal from "@/components/about/WhyLocal";
 import AboutCta from "@/components/about/AboutCta";
 import Testimonials from "@/components/about/Testimonials";
+import TeamSection from "@/components/about/TeamSection";
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import { pageMetadata } from "@/lib/metadata";
 import { routing } from "@/i18n/routing";
@@ -62,6 +63,9 @@ export default async function Page({
       <AboutUs />
       <Services />
       <WhyLocal locale={locale} />
+      {/* Команда — после «почему местный оператор»: довод «мы местные»
+          сразу подкреплён лицами. Пустой команды на странице нет. */}
+      <TeamSection locale={locale} />
       {/* Блок «Sayoda Travel в цифрах» пока снят по просьбе заказчика.
           Компонент и переводы на месте — вернуть строкой
           <Facts locale={locale} /> сюда же. */}

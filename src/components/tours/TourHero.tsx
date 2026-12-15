@@ -6,6 +6,7 @@ import { MdOutlineAccessTime } from "react-icons/md";
 import { HiTranslate } from "react-icons/hi";
 import { VscTypeHierarchySub } from "react-icons/vsc";
 import { IoLocationSharp } from "react-icons/io5";
+import { MdGroups } from "react-icons/md";
 import Image from "next/image";
 import { PoppinFont } from "@/components/ui/Fonts";
 import {
@@ -112,6 +113,14 @@ export default async function TourHero({
         icon={<MdOutlineAccessTime size={22} />}
         label={t("duration")}
         value={days !== null ? t("days", { count: days }) : ""}
+      />
+      {/* Размер группы — вторым, сразу за длительностью: это второй
+          вопрос, который турист задаёт о туре («поедем ли мы толпой»).
+          Пусто — ячейки нет, Fact сам ничего не рисует. */}
+      <Fact
+        icon={<MdGroups size={22} />}
+        label={t("groupSize")}
+        value={plainText(tour.group_size ?? "")}
       />
       <Fact
         icon={<VscTypeHierarchySub size={22} />}
@@ -254,7 +263,12 @@ export default async function TourHero({
           Карточка при этом — прямой потомок колонки, иначе ограничителем
           стал бы промежуточный блок высотой по содержимому.
         */}
-        <aside className="lg:col-start-2 lg:row-start-1 lg:row-span-2 lg:self-stretch">
+        <aside
+          // По этой метке панель разделов узнаёт, видна ли ещё карточка,
+          // и решает, в какую ширину ей вставать, см. SectionNavBar.
+          data-booking-column
+          className="lg:col-start-2 lg:row-start-1 lg:row-span-2 lg:self-stretch"
+        >
           <div className="mb-4">{facts}</div>
           {/* top-28, а не top-24: липкая шапка ровно 96 пикселей, и при
               отступе 96 карточка вставала к ней впритык, без просвета. */}

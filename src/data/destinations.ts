@@ -466,31 +466,3 @@ export const destinations: Destination[] = [
   kyrgyzstan,
   tajikistan,
 ];
-
-export const getDestination = (slug: string): Destination | undefined =>
-  destinations.find((d) => d.slug === slug);
-
-/**
- * Match a free-text title (e.g. a slider card title in any language) to a
- * destination by comparing it against the localized country names and slug.
- * Returns the destination whose name is contained in / contains the title.
- */
-export const findDestinationByName = (
-  ...titles: (string | undefined)[]
-): Destination | undefined => {
-  for (const raw of titles) {
-    const name = raw?.trim().toLowerCase();
-    if (!name) continue;
-    const found = destinations.find((d) => {
-      const candidates = [d.slug, ...Object.values(d.name)].map((v) =>
-        v.toLowerCase(),
-      );
-      return candidates.some((c) => name.includes(c) || c.includes(name));
-    });
-    if (found) return found;
-  }
-  return undefined;
-};
-
-export const localize = (value: Localized, locale: string): string =>
-  value[locale as DestLocale] ?? value.en;

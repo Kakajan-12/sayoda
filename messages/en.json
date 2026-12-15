@@ -131,7 +131,8 @@
     "testimonial": "Testimonials",
     "similar": "Similar Tours",
     "highlights": "Tour Highlights",
-    "tours": "Tours"
+    "tours": "Tours",
+    "video": "Video"
   },
   "Header": {
     "main": "Home",
@@ -208,7 +209,11 @@
     "close": "Close",
     "group-type": "Tour type",
     "group-category": "Format",
-    "group-location": "Country"
+    "group-location": "Country",
+    "duration": "Duration",
+    "days_1_5": "1–5 days",
+    "days_6_10": "6–10 days",
+    "days_11": "11+ days"
   },
   "Explore": {
     "title": "Explore the Heart of Central Asia",
@@ -247,12 +252,11 @@
     "departureDate": "Departure date",
     "chooseDeparture": "Pick a departure date and we will confirm availability",
     "showMap": "Show the map",
-    "showMapNote": "The map will load from Google"
+    "showMapNote": "The map will load from Google",
+    "groupSize": "Group size",
+    "showVideo": "Play the video",
+    "showVideoNote": "The video will load from YouTube"
   },
-  "Include": [
-    "Included",
-    "Not Included"
-  ],
   "About": {
     "title": "About Sayoda Travel — Tour Operator in Ashgabat",
     "text": "Sayoda Travel is a licensed inbound tour operator based in Ashgabat. We prepare the letter of invitation and visa support, arrange guides, transport and hotels, and run the routes ourselves — the Darvaza gas crater, ancient Merv, Nisa, Kunya-Urgench and the Yangykala canyon. Tours across Uzbekistan, Kazakhstan, Kyrgyzstan and Tajikistan continue the same trip when you want more of Central Asia.",
@@ -460,7 +464,16 @@
     "travelTax": "Travel tax",
     "bookNow": "Book now",
     "loading": "Loading hotels...",
-    "notFound": "No hotels found"
+    "notFound": "No hotels found",
+    "tripadvisorRating": "{rating} out of 5 on TripAdvisor",
+    "tripadvisorReviews": "{count, plural, one {# review} other {# reviews}}",
+    "readReviews": "Reviews on TripAdvisor",
+    "details": "Hotel details",
+    "amenitiesTitle": "Amenities",
+    "askAbout": "Ask about rooms",
+    "allIn": "All hotels: {country}",
+    "photos": "Hotel photos",
+    "metaFallback": "{name}, {city}: amenities, what is included, booking through Sayoda Travel."
   },
   "Destinations": {
     "tabGeneral": "General Information",
@@ -471,7 +484,9 @@
     "days": "days",
     "viewTour": "View Tour",
     "noTours": "No tours available for this destination yet.",
-    "noSights": "No articles available yet."
+    "noSights": "No articles available yet.",
+    "allSights": "All sights",
+    "otherSights": "More about the country"
   },
   "Consent": {
     "title": "Cookie consent",
@@ -531,5 +546,22 @@
     "nothingHint": "Check the keyboard layout and try a shorter word — or see what we have:",
     "goTours": "All tours",
     "goBlog": "All articles"
+  },
+  "TourBadge": {
+    "bestseller": "Bestseller",
+    "best_price": "Best price",
+    "new": "New"
+  },
+  "Team": {
+    "title": "Our team",
+    "intro": "The people who plan your route, prepare your letter of invitation and meet you in Ashgabat.",
+    "viewProfile": "Profile",
+    "close": "Close",
+    "languages": "Languages",
+    "experience": "Experience",
+    "years": "{count, plural, one {# year} other {# years}}",
+    "homeTitle": "Who will travel with you",
+    "homeText": "A local team from Ashgabat: guides, managers and visa specialists. We run the routes we tell you about ourselves.",
+    "homeLink": "Meet the team"
   }
 }

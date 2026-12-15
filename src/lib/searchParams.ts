@@ -41,3 +41,21 @@ export const asIds = (value: string | string[] | undefined): string[] => {
 /** Номер страницы: меньше первой не бывает, мусор считаем первой. */
 export const asPage = (value: string | string[] | undefined) =>
   Math.max(1, Number.parseInt(one(value), 10) || 1);
+
+/**
+ * Диапазоны длительности для быстрых кнопок каталога.
+ *
+ * Значения — ровно то, что понимает бэкенд в параметре days: «от-до»,
+ * а «11-» без верхней границы значит «11 и больше». Набор закрытый:
+ * в адрес можно вписать что угодно, а до сервера доходит только это.
+ */
+export const DAY_RANGES = ["1-5", "6-10", "11-"] as const;
+export type DayRange = (typeof DAY_RANGES)[number];
+
+/** Диапазоны из адреса — без повторов и в порядке кнопок. */
+export const asDays = (value: string | string[] | undefined): DayRange[] => {
+  const parts = (Array.isArray(value) ? value.join(",") : String(value ?? ""))
+    .split(",")
+    .map((part) => part.trim());
+  return DAY_RANGES.filter((range) => parts.includes(range));
+};

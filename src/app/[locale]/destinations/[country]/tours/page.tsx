@@ -13,7 +13,8 @@ import {
 import TourCards from "@/components/home/TourCards";
 import ToursFilters from "@/components/tours/ToursFilters";
 import PageLinks from "@/components/ui/PageLinks";
-import { asIds, asPage, one, type Search } from "@/lib/searchParams";
+import { asDays, asIds, asPage, one, type Search } from "@/lib/searchParams";
+import DurationPills from "@/components/tours/DurationPills";
 
 export const revalidate = 300;
 
@@ -68,6 +69,7 @@ export default async function ToursPage({
     destination: [] as string[],
     popular: "",
     q: one(search.q).slice(0, 100),
+    days: asDays(search.days),
   };
   const page = asPage(search.page);
 
@@ -90,6 +92,7 @@ export default async function ToursPage({
       type: values.type.join(","),
       cat: values.cat.join(","),
       q: values.q,
+      days: values.days.join(","),
     }),
     getTourTypes(),
     getTourCategories(),
@@ -109,7 +112,7 @@ export default async function ToursPage({
    * ушёл бы со страницы вместо того, чтобы снять лишнюю галочку.
    */
   const isFiltered = Boolean(
-    values.type.length || values.cat.length || values.q,
+    values.type.length || values.cat.length || values.q || values.days.length,
   );
 
   return (
@@ -134,6 +137,18 @@ export default async function ToursPage({
             inset
         />
 
+        <div className="mb-6">
+          <DurationPills
+            active={values.days}
+            params={{
+              type: values.type.join(","),
+              cat: values.cat.join(","),
+              q: values.q,
+            }}
+            basePath={basePath}
+            locale={locale}
+          />
+        </div>
       </div>
 
       {items.length > 0 ? (
@@ -154,6 +169,7 @@ export default async function ToursPage({
           type: values.type.join(","),
           cat: values.cat.join(","),
           q: values.q,
+          days: values.days.join(","),
         }}
         label={filterLabels("filter")}
       />

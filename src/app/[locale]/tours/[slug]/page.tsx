@@ -7,10 +7,12 @@ import TourHighlights from "@/components/tours/TourHighlights";
 import TourDepartures from "@/components/tours/TourDepartures";
 import TourSectionNav from "@/components/tours/TourSectionNav";
 import TourItinerary from "@/components/tours/TourItinerary";
+import TourVideo, { youtubeId } from "@/components/tours/TourVideo";
 import IncludesExcludes from "@/components/tours/IncludesExcludes";
 import Gallery from "@/components/tours/Gallery";
 import Map from "@/components/tours/Map";
 import RelatedTours from "@/components/tours/RelatedTours";
+import TourInquiryDialog from "@/components/tours/TourInquiryDialog";
 import { PoppinFont } from "@/components/ui/Fonts";
 import { getContacts, whatsappHref } from "@/lib/api/contacts";
 import { getSettings } from "@/lib/api/settings";
@@ -222,6 +224,7 @@ export default async function Page({
         <TourSectionNav
           locale={locale}
           hasItinerary={itinerary.length > 0}
+          hasVideo={Boolean(youtubeId(tour.video_url))}
           hasIncluded={includes.length > 0 || excludes.length > 0}
           hasDepartures={departures.length > 0}
           hasGallery={photos.length > 0}
@@ -249,6 +252,8 @@ export default async function Page({
         )}
 
         <TourItinerary days={itinerary} locale={locale} />
+
+        <TourVideo url={tour.video_url} tourTitle={tourTitle} locale={locale} />
       </TourHero>
 
       <div className="mt-14">
@@ -282,6 +287,10 @@ export default async function Page({
         смотрит на другие предложения.
       */}
       <RelatedTours tour={tour} locale={locale} />
+
+      {/* Окно заявки — одно на страницу; открывают его кнопки
+          «Бронировать» в карточке и в расписании. */}
+      <TourInquiryDialog tourId={tour.id} tourTitle={tourTitle} />
     </div>
   );
 }

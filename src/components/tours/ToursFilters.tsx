@@ -55,6 +55,12 @@ export interface ToursFilterValues {
    * условий. Объявлен явно, чтобы не потерялся при первой же правке.
    */
   q?: string;
+  /**
+   * Диапазоны длительности. Выбираются кнопками над списком, не в этой
+   * панели, но должны переживать смену остальных фильтров — поэтому
+   * лежат в тех же значениях, которые apply собирает в адрес.
+   */
+  days?: string[];
 }
 
 interface Props {
@@ -82,7 +88,8 @@ interface Props {
   inset?: boolean;
 }
 
-const EMPTY = { type: [], cat: [], destination: [] };
+// Сброс снимает и длительность: «Сбросить» значит «показать всё».
+const EMPTY = { type: [], cat: [], destination: [], days: [] };
 
 export default function ToursFilters({
   values,
@@ -142,7 +149,10 @@ export default function ToursFilters({
     onChange: (next: Partial<ToursFilterValues>) => void,
   ) => {
     const isFiltered = Boolean(
-      current.type.length || current.cat.length || current.destination.length,
+      current.type.length ||
+        current.cat.length ||
+        current.destination.length ||
+        current.days?.length,
     );
     const hasDestinations = destinationOptions.length > 0;
 

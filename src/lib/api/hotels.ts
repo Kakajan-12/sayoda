@@ -41,6 +41,21 @@ export interface Hotel {
   included_breakfast: number;
   included_travel_tax: number;
   book_url: string | null;
+  /** Адрес страницы отеля: /hotels/<slug>. Заполнен у всех с миграции 026. */
+  slug?: string | null;
+  /** Описание для страницы — простой текст, абзацы через пустую строку. */
+  description_tk?: string | null;
+  description_en?: string | null;
+  description_ru?: string | null;
+  /**
+   * Оценка с TripAdvisor и число отзывов — редактор переписывает их руками,
+   * см. миграцию 026. Ссылка ведёт туда, где их можно проверить.
+   */
+  tripadvisor_url?: string | null;
+  tripadvisor_rating?: number | string | null;
+  tripadvisor_reviews?: number | null;
+  /** Плашка «Безопасное и гигиеничное проживание» — отмечает редактор (миграция 028). */
+  safe_stays?: number;
   /** Из связанного города. */
   city_tk: string;
   city_en: string;
@@ -64,6 +79,50 @@ export async function getHotels(): Promise<Hotel[]> {
     // страдает.
     return [];
   }
+}
+
+/** Отель со страницы отеля — с фото для галереи. */
+export interface HotelWithGallery extends Hotel {
+  gallery: { id: number; image: string; sort_order: number }[];
+}
+
+/** Один отель по адресу страницы; null — такого нет или API недоступен. */
+export async function getHotelBySlug(slug: string): Promise<HotelWithGallery | null> {
+  try {
+    const res = await fetch(
+      `${BASE_API_URL}/api/hotels/slug/${encodeURIComponent(slug)}`,
+      { next: { revalidate: HOTELS_REVALIDATE } },
+    );
+    if (!res.ok) return null;
+    const data = await res.json();
+    if (!data || typeof data !== "object" || Array.isArray(data)) return null;
+    return { ...(data as Hotel), gallery: Array.isArray(data.gallery) ? data.gallery : [] };
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Оценка TripAdvisor числом или null. MySQL отдаёт DECIMAL строкой («4.5»),
+ * поэтому приводим здесь, а не в каждом месте показа.
+ */
+export function tripadvisorRating(hotel: Hotel): number | null {
+  const n = Number(hotel.tripadvisor_rating);
+  return hotel.tripadvisor_rating != null && Number.isFinite(n) && n >= 1 && n <= 5 ? n : null;
+}
+
+/**
+ * Описание отеля строго на языке страницы, без отката на английский.
+ *
+ * У остальных полей откат уместен: название или город на другом языке
+ * лучше пустоты. С описанием иначе: русская страница с английским текстом
+ * для поиска — повтор английской, а для человека — непереведённая
+ * страница. Описания на этом языке нет — страница закрыта от поисковиков,
+ * см. страницу отеля.
+ */
+export function hotelDescription(hotel: Hotel, locale: string): string {
+  const record = hotel as unknown as Record<string, string | null | undefined>;
+  return String(record[`description_${locale}`] ?? "").trim();
 }
 
 /** Значение поля на нужном языке с откатом на английский, затем на туркменский. */
