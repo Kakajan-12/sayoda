@@ -85,7 +85,7 @@ export default async function TourItinerary({
                     {index + 1}
                   </span>
                   <span className="sr-only">
-                    {tp("day")} {index + 1}
+                    {tp("dayNumber", { n: index + 1 })}
                   </span>
 
                   <span className="flex-1 font-semibold sm:text-lg">

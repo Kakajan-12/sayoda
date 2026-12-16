@@ -243,6 +243,7 @@
     "days": "{count, plural, one {# day} other {# days}}",
     "lang": "Lang",
     "day": "Day",
+    "dayNumber": "Day {n}",
     "overview": "Overview",
     "routeOnMap": "Route on the map",
     "seatsLeft": "{count, plural, one {# seat left} other {# seats left}}",

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { localeInfo } from "@/i18n/locales";
 import { getTranslations } from "next-intl/server";
 import { SITE_NAME, absoluteUrl, alternatesFor } from "@/lib/site";
 
@@ -61,7 +62,7 @@ export async function pageMetadata(
     openGraph: {
       type: "website",
       siteName: SITE_NAME,
-      locale,
+      locale: localeInfo(locale).og,
       url: alternates.canonical,
       title,
       description,

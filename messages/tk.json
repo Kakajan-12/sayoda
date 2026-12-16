@@ -244,6 +244,7 @@
     "days": "{count} gün",
     "lang": "Diller",
     "day": "Gün",
+    "dayNumber": "Gün {n}",
     "overview": "Syn",
     "routeOnMap": "Kartada ugur",
     "seatsLeft": "{count, plural, one {# ýer galdy} other {# ýer galdy}}",

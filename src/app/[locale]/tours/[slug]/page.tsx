@@ -1,4 +1,5 @@
 import React from "react";
+import { localeInfo } from "@/i18n/locales";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -133,7 +134,7 @@ export async function generateMetadata({
     openGraph: {
       type: "article",
       siteName: SITE_NAME,
-      locale,
+      locale: localeInfo(locale).og,
       url: alternates.canonical,
       title: name,
       description,

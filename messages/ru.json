@@ -244,6 +244,7 @@
     "days": "{count, plural, one {# день} few {# дня} many {# дней} other {# дней}}",
     "lang": "Языки",
     "day": "День",
+    "dayNumber": "День {n}",
     "overview": "Обзор",
     "routeOnMap": "Маршрут на карте",
     "seatsLeft": "{count, plural, one {осталось # место} few {осталось # места} many {осталось # мест} other {осталось # мест}}",

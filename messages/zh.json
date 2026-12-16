@@ -1,0 +1,560 @@
+{
+  "Seo": {
+    "home": {
+      "title": "土库曼斯坦旅游——达尔瓦扎、阿什哈巴德与梅尔夫古城",
+      "description": "土库曼斯坦持牌旅行社。达尔瓦扎天然气坑、阿什哈巴德、梅尔夫和库尼亚-乌尔根奇跟团游与私人游，提供签证协助和邀请函（LOI）。价格低至586美元起。"
+    },
+    "tours": {
+      "title": "土库曼斯坦旅游线路与价格",
+      "description": "浏览土库曼斯坦及中亚的跟团游和私人游——行程、天数和人均价格。直接向阿什哈巴德的本地旅行社预订。"
+    },
+    "blog": {
+      "title": "土库曼斯坦旅行指南",
+      "description": "面向旅行者的土库曼斯坦文章：达尔瓦扎天然气坑、梅尔夫古城、尼萨、科瓦塔、扬格卡拉峡谷和土库曼文化。"
+    },
+    "about": {
+      "title": "关于 Sayoda Travel——阿什哈巴德本地旅行社",
+      "description": "Sayoda Travel 是总部位于阿什哈巴德的持牌入境旅行社。我们在土库曼斯坦全境提供签证协助、导游、交通和住宿安排。"
+    },
+    "contacts": {
+      "title": "联系土库曼斯坦本地旅行社",
+      "description": "通过电话、电子邮件或 WhatsApp 联系阿什哈巴德的 Sayoda Travel。我们会在一个工作日内回复线路和签证咨询。"
+    },
+    "hotels": {
+      "title": "土库曼斯坦酒店",
+      "description": "我们在土库曼斯坦合作的酒店——阿什哈巴德、马雷、土库曼纳巴德和达绍古兹。可包含在旅游套餐中，也可单独预订。"
+    },
+    "destination": {
+      "title": "{country}旅游——线路、价格与签证",
+      "description": "由持牌旅行社提供的{country}旅游：跟团与私人行程、酒店、签证协助和邀请函。"
+    },
+    "tourFallbackDescription": "由持牌本地旅行社 Sayoda Travel 带领的土库曼斯坦导览游。含签证协助和邀请函。",
+    "days": "{count, plural, other {#天}}",
+    "search": {
+      "title": "搜索",
+      "description": "搜索关于土库曼斯坦和中亚的线路与文章。"
+    },
+    "turkmenistanVisa": {
+      "title": "土库曼斯坦签证与邀请函（LOI）",
+      "description": "如何办理土库曼斯坦旅游签证：邀请函、办理时间、驻阿什哈巴德及海外使馆、陆路口岸。由阿什哈巴德持牌旅行社整理。"
+    },
+    "destinationTab": {
+      "tours": {
+        "title": "{country}旅游线路与价格",
+        "heading": "{country}旅游线路",
+        "description": "{country}跟团游和私人游：每日行程、天数、出发日期和人均价格。直接向持牌本地旅行社预订。"
+      },
+      "hotels": {
+        "title": "{country}酒店——住在哪里",
+        "heading": "{country}酒店",
+        "description": "我们为游客预订的{country}酒店——市中心、中档和高档。可包含在旅游套餐中，也可单独预订。"
+      },
+      "sights": {
+        "title": "{country}必看景点",
+        "heading": "{country}景点",
+        "description": "{country}有什么值得看：地标、古城、沙漠和山脉，由持牌本地旅行社为您介绍。"
+      },
+      "visa": {
+        "title": "{country}签证——规定与邀请函",
+        "heading": "{country}签证：如何申请",
+        "description": "如何办理{country}签证：所需文件、邀请函、办理时间、使馆和边境口岸。由持牌旅行社整理。"
+      }
+    },
+    "booking": {
+      "title": "预订土库曼斯坦旅游",
+      "description": "向 Sayoda Travel 发送预订申请：选择线路，告诉我们出行日期和人数。我们会在一个工作日内回复行程和价格。"
+    }
+  },
+  "Contact": {
+    "whatsappLabel": "在 WhatsApp 上与我们聊天",
+    "whatsappPrefill": "您好！我想咨询土库曼斯坦旅游。",
+    "whatsappTour": "您好！我对这条线路感兴趣：{tour}。能告诉我出发日期和余位情况吗？",
+    "askOnWhatsapp": "在 WhatsApp 上咨询"
+  },
+  "Home": {
+    "h1": "土库曼斯坦旅游——达尔瓦扎、阿什哈巴德与梅尔夫古城",
+    "subtitle": "阿什哈巴德的持牌本地旅行社。邀请函、签证、导游和交通都由我们安排——您只需享受旅程。",
+    "cta": "查看线路与价格",
+    "ctaPlan": "规划我的行程",
+    "priceTitle": "去土库曼斯坦旅游要花多少钱？",
+    "priceLead": "以下是各种天数行程的最低价格。每条线路的页面都标明了价格和包含的项目。",
+    "priceFrom": "起价",
+    "priceShort": "3天",
+    "priceMid": "4–5天",
+    "priceLong": "6天及以上",
+    "pricePerPerson": "每人",
+    "priceIncluded": "通常包含",
+    "priceExcluded": "不包含",
+    "priceNote": "详细清单见各线路页面。",
+    "priceCta": "查看全部线路与价格",
+    "priceIncludedItems": [
+      "邀请函、登记和通行证",
+      "沿途酒店，行程需要时住帐篷",
+      "全程导游",
+      "交通和接送，从机场到机场",
+      "行程包含的国内航班",
+      "全餐：早餐、午餐和晚餐",
+      "博物馆和古迹门票"
+    ],
+    "priceExcludedItems": [
+      "国际机票",
+      "签证费和移民税",
+      "旅行保险",
+      "单人房差价",
+      "个人消费和小费"
+    ]
+  },
+  "Common": {
+    "noTours": "未找到线路",
+    "noTestimonials": "暂无评价",
+    "emptyGallery": "相册为空",
+    "loadError": "出了点问题。请刷新页面或直接联系我们。",
+    "loading": "加载中…",
+    "noText": "介绍即将上线。",
+    "close": "关闭",
+    "prev": "上一张",
+    "next": "下一张",
+    "zoomIn": "放大",
+    "zoomOut": "缩小",
+    "fullscreen": "全屏",
+    "exitFullscreen": "退出全屏"
+  },
+  "SectionTitle": {
+    "popular": "热门线路",
+    "blogs": "旅行指南",
+    "itinerary": "行程安排",
+    "includnesses": "费用包含与不含",
+    "gallery": "相册",
+    "map": "地图",
+    "why": "为什么选择 Sayoda Travel？",
+    "how": "我们的工作方式",
+    "testimonial": "游客评价",
+    "similar": "相似线路",
+    "highlights": "行程亮点",
+    "tours": "线路",
+    "video": "视频"
+  },
+  "Header": {
+    "main": "首页",
+    "tours": "线路",
+    "about": "关于我们",
+    "blog": "旅行指南",
+    "contact": "联系我们",
+    "destinations": "目的地",
+    "search": "搜索"
+  },
+  "Footer": {
+    "location": "地址",
+    "phone": "电话",
+    "email": "电子邮件",
+    "usefulTitle": "实用链接",
+    "destinationsTitle": "目的地",
+    "ourTitle": "我们的服务",
+    "license": "旅行社经营许可证",
+    "useful": [
+      "关于我们",
+      "旅行指南",
+      "联系我们"
+    ],
+    "our": [
+      "线路",
+      "酒店",
+      "咨询线路"
+    ],
+    "privacyLink": "隐私政策"
+  },
+  "Blogs": {
+    "learn": "了解更多",
+    "all": "全部文章",
+    "blogs": "土库曼斯坦旅行指南",
+    "date": "日期"
+  },
+  "Trust": {
+    "licensed": "持牌旅行社",
+    "license": "许可证",
+    "since": "自{year}年起运营",
+    "local": "阿什哈巴德自有团队",
+    "visa": "邀请函和签证由我们办理",
+    "guides": "俄语、英语和土库曼语导游"
+  },
+  "VisaBlock": {
+    "title": "土库曼斯坦签证与邀请函",
+    "text": "没有持牌本地旅行社出具的邀请函，土库曼斯坦不签发旅游签证。邀请函由我们办理：您只需发送护照复印件和申请表，其余交给我们。",
+    "cta": "如何办理签证",
+    "steps": [
+      "选择线路，并与我们商定日期。",
+      "发送护照复印件和填写完整的申请表。",
+      "收到获批的邀请函——通常需要2–3周。",
+      "在使馆或抵达阿什哈巴德机场时领取签证。"
+    ]
+  },
+  "Faq": {
+    "title": "常见问题"
+  },
+  "HomeLead": {
+    "title": "规划您的行程",
+    "text": "告诉我们您想去哪里、什么时候出发。我们会在一个工作日内回复，附上行程、价格以及办理签证所需材料清单。",
+    "subject": "来自首页的咨询",
+    "phone": "电话或 WhatsApp（选填）",
+    "message": "您想去哪里、什么时候出发？",
+    "btn": "发送咨询"
+  },
+  "Filter": {
+    "all-types": "全部类型",
+    "all-categories": "全部类别",
+    "all-locations": "全部国家",
+    "reset": "重置筛选",
+    "search": "搜索",
+    "filter": "筛选",
+    "close": "关闭",
+    "group-type": "线路类型",
+    "group-category": "形式",
+    "group-location": "国家",
+    "duration": "天数",
+    "days_1_5": "1–5天",
+    "days_6_10": "6–10天",
+    "days_11": "11天以上"
+  },
+  "Explore": {
+    "title": "探索中亚腹地",
+    "desc": "我们是一支充满热情的旅行专家团队，致力于在中亚最神秘、最迷人的国家之一打造难忘的旅程。从梅尔夫古城遗址到令人着迷的达尔瓦扎天然气坑，我们精心设计融合历史、文化与探险的独特体验。",
+    "secTitle": "我们提供",
+    "offers": [
+      "土库曼斯坦、乌兹别克斯坦、塔吉克斯坦、哈萨克斯坦和吉尔吉斯斯坦精品线路。",
+      "沿传奇丝绸之路的文化与历史探索之旅。",
+      "穿越壮丽山脉、沙漠和古城的探险之旅。"
+    ]
+  },
+  "TourPerPage": {
+    "from": "起价",
+    "perPerson": "每人",
+    "available": "可预订",
+    "category": "类别",
+    "notes": "重要提示",
+    "destinations": "目的地",
+    "duration": "天数",
+    "languages": "语言",
+    "tour": "线路类型",
+    "dates": "日期与余位",
+    "include": "费用包含",
+    "notincluded": "费用不含",
+    "whats": "费用包含与不含",
+    "price": "价格",
+    "days": "{count, plural, other {#天}}",
+    "lang": "语言",
+    "day": "第",
+    "dayNumber": "第{n}天",
+    "overview": "概览",
+    "routeOnMap": "地图上的路线",
+    "seatsLeft": "{count, plural, other {剩余#个名额}}",
+    "seatsAvailable": "有余位",
+    "soldOut": "已满",
+    "closedForBooking": "停止预订",
+    "departureDate": "出发日期",
+    "chooseDeparture": "选择出发日期，我们会为您确认余位",
+    "showMap": "显示地图",
+    "showMapNote": "地图将从 Google 加载",
+    "groupSize": "团队人数",
+    "showVideo": "播放视频",
+    "showVideoNote": "视频将从 YouTube 加载"
+  },
+  "About": {
+    "title": "关于 Sayoda Travel——阿什哈巴德旅行社",
+    "text": "Sayoda Travel 是总部位于阿什哈巴德的持牌入境旅行社。我们办理邀请函和签证协助，安排导游、交通和酒店，并亲自运营线路——达尔瓦扎天然气坑、梅尔夫古城、尼萨、库尼亚-乌尔根奇和扬格卡拉峡谷。如果您想看更多中亚风光，乌兹别克斯坦、哈萨克斯坦、吉尔吉斯斯坦和塔吉克斯坦的线路可以延续同一趟旅程。",
+    "whyTitle": "为什么选择本地旅行社",
+    "whyCardTitle": [
+      "邀请函由我们出具",
+      "通行证是行程的一部分",
+      "导游就住在这里"
+    ],
+    "whyCardText": [
+      "没有邀请函就无法获得土库曼斯坦旅游签证，而只有持牌本地旅行社才能申请。我们亲自办理：您只需发送护照复印件和表格，其余交给我们。",
+      "达尔瓦扎、边境地区和部分景点需要提前办理手续。我们会把这些纳入行程规划，而不是让您到了检查站才发现。",
+      "我们的导游常住土库曼斯坦，而不是旺季才临时飞来。他们知道下雨后哪条路能走、火坑什么时候最好看，以及在马雷哪里吃饭。"
+    ],
+    "factsTitle": "Sayoda Travel 数据一览",
+    "factSince": "成立于",
+    "factTeam": "团队人数",
+    "factTravellers": "接待游客",
+    "factLanguages": "导游语言",
+    "factLicence": "旅行社经营许可证",
+    "ctaTitle": "规划您的土库曼斯坦之旅",
+    "ctaText": "告诉我们您的日期和想看的地方，我们会回复路线和人均价格。",
+    "ctaTours": "查看线路",
+    "ctaContact": "联系我们"
+  },
+  "Services": {
+    "provide": "我们做什么",
+    "text": "土库曼斯坦之旅所需的一切，一站式安排：",
+    "cardtitle": [
+      "签证协助与邀请函",
+      "导览游",
+      "交通与酒店",
+      "定制路线"
+    ],
+    "cardtext": [
+      "我们办理并递交邀请函，并指导您在使馆或抵达阿什哈巴德时领取签证。",
+      "固定日期的跟团出发，以及按您日期安排的私人旅行，配有会说您语言的本地导游。",
+      "全程车辆和司机，阿什哈巴德、马雷和达绍古兹的酒店，以及达尔瓦扎沙漠营地住宿。",
+      "告诉我们日期、兴趣和节奏——我们围绕您设计行程，可包含邻国。"
+    ]
+  },
+  "Why": {
+    "cardtitle": [
+      "持牌本地旅行社",
+      "我们为您办理邀请函",
+      "私人游和跟团游",
+      "本地导游和司机",
+      "亲自考察的酒店",
+      "WhatsApp 即时答复",
+      "路线按您调整",
+      "无隐藏费用"
+    ],
+    "cardtext": [
+      "自有许可证，办公室设在阿什哈巴德——我们不是通过中间商转售的代理。",
+      "没有邀请函就无法获得土库曼斯坦签证。我们为您准备并递交。",
+      "可参加固定日期的团，也可以和自己的同伴按自己的节奏出行。",
+      "熟悉历史的土库曼导游，熟悉道路的司机。",
+      "酒店由我们亲自挑选和考察，而不是从目录里随便选。",
+      "给我们留言，阿什哈巴德的工作人员会亲自回复——英语或俄语。",
+      "日期、酒店、节奏、额外停留点：任何行程都可以为您重新安排。",
+      "费用包含和不含的项目都完整列在每条线路的页面上。"
+    ]
+  },
+  "Work": {
+    "cardtitle": [
+      "选择目的地和旅游套餐",
+      "定制您的体验",
+      "轻松预订"
+    ],
+    "cardtext": [
+      "在“线路”栏目浏览现成的行程：每条都标明路线、天数、导游语言和人均价格。如果没有合适的，请给我们留言，我们会根据您的日期提供方案。",
+      "每位旅行者都不一样！我们的团队会帮您个性化行程，按您的需要调整活动、住宿和出行日期。想多加几天或去一个特别的地方？没问题。",
+      "行程确定后，我们会立即确认预订。如有任何疑问，随时通过 WhatsApp 或电子邮件联系我们。"
+    ]
+  },
+  "Discover": {
+    "title": "土库曼斯坦与中亚旅游",
+    "text": "探索我们精选的土库曼斯坦、乌兹别克斯坦、塔吉克斯坦、吉尔吉斯斯坦和哈萨克斯坦线路。无论您追寻文化遗产、壮丽风光还是刺激冒险，这里都有适合您的行程！",
+    "des": "目的地",
+    "tour": "线路类型",
+    "travel": "旅行方式",
+    "btnSearch": "搜索"
+  },
+  "Unveiling": {
+    "title": "土库曼斯坦旅行指南——文章与建议",
+    "text": "探索我们精选的土库曼斯坦、乌兹别克斯坦、塔吉克斯坦、吉尔吉斯斯坦和哈萨克斯坦线路。无论您追寻文化遗产、壮丽风光还是刺激冒险，这里都有适合您的行程！"
+  },
+  "ContactUs": {
+    "title": "联系阿什哈巴德的 Sayoda Travel",
+    "cardtitle": [
+      "我们的地址",
+      "发送邮件",
+      "致电我们"
+    ],
+    "cardtext": [
+      "土库曼斯坦，阿什哈巴德"
+    ],
+    "Iname": "姓名",
+    "Iemail": "电子邮件",
+    "Isubject": "主题",
+    "Imessage": "留言",
+    "btn": "发送留言",
+    "successTitle": "留言已发送！",
+    "successMessage": "感谢您的来信，我们会尽快回复。",
+    "close": "关闭",
+    "detailsTitle": "联系方式",
+    "labelAddress": "办公室",
+    "labelPhone": "电话",
+    "labelEmail": "电子邮件",
+    "labelWhatsapp": "WhatsApp",
+    "labelInstagram": "Instagram",
+    "labelHours": "工作时间",
+    "labelReply": "回复时间",
+    "labelLanguages": "服务语言",
+    "hoursNote": "阿什哈巴德时间，UTC+5",
+    "replyValue": "工作日{hours}小时内回复",
+    "includeTitle": "留言中请写明",
+    "includeText": "一次提供的信息越完整，您就越快收到路线和报价，而不是一轮又一轮的问答。",
+    "includeItems": [
+      "出行日期；如果还没确定，写月份即可。",
+      "出行人数，是否有儿童。",
+      "想看什么——火坑、古城、峡谷，还是全都想看。",
+      "您的国籍：邀请函需根据护照办理。"
+    ],
+    "formTitle": "给我们留言",
+    "mapTitle": "我们办公室在地图上的位置",
+    "days": {
+      "Mo": "周一",
+      "Tu": "周二",
+      "We": "周三",
+      "Th": "周四",
+      "Fr": "周五",
+      "Sa": "周六",
+      "Su": "周日"
+    }
+  },
+  "Visa": {
+    "turkmenVisa": "土库曼斯坦签证",
+    "embassiesIn": "驻土库曼斯坦使馆",
+    "embassiesAbroad": "土库曼斯坦驻外使馆",
+    "crossingBorders": "边境口岸",
+    "institutionName": "机构名称",
+    "head": "负责人",
+    "position": "职务",
+    "contactInfo": "联系方式",
+    "embassiesInText": "驻土库曼斯坦外国使领馆的信息即将在此公布。",
+    "crossingBordersText": "有关边境口岸和通关手续的详细信息，请参阅“土库曼斯坦签证”栏目。"
+  },
+  "Booking": {
+    "bookings": "预订",
+    "send": "发送申请",
+    "title": "准备好探索中亚了吗？预订梦想之旅很简单！",
+    "contact": "联系方式",
+    "tour": "行程信息",
+    "Iemail": "电子邮件",
+    "Iname": "名",
+    "Isurname": "姓",
+    "Icountry": "国籍",
+    "Iphone": "电话（含区号）",
+    "Itravelers": "出行人数",
+    "Icomment": "备注及补充信息",
+    "subtitle": "填写表格——我们会在一个工作日内回复，并发送行程和价格。",
+    "yourTour": "所选线路",
+    "sectionTrip": "关于行程",
+    "optional": "选填",
+    "requiredNote": "带星号的字段用于回复您，其余信息帮助我们更准确地报价。",
+    "successMsg": "您的申请已发送。我们会在一个工作日内回复。",
+    "errorMsg": "申请发送失败。请重试，或通过 WhatsApp 联系我们。",
+    "datePlaceholder": "选择日期",
+    "dateClear": "清除",
+    "datePrevMonth": "上个月",
+    "dateNextMonth": "下个月",
+    "dateDialog": "选择出发日期",
+    "sendingTitle": "正在发送申请…",
+    "sendingMsg": "请稍候，不要关闭此窗口。",
+    "successTitle": "申请已发送",
+    "errorTitle": "申请未发送",
+    "close": "关闭",
+    "retry": "重试"
+  },
+  "NotFound": {
+    "title": "页面未找到",
+    "description": "抱歉，您访问的页面不存在或已被移动。",
+    "home": "返回首页"
+  },
+  "Hotels": {
+    "title": "土库曼斯坦酒店",
+    "all": "全部",
+    "reviews": "条评价",
+    "safeStays": "安全卫生住宿",
+    "freeBreakfast": "免费早餐",
+    "kidsPlayArea": "儿童游乐区",
+    "freeParking": "免费停车",
+    "freeWifi": "免费 Wi-Fi",
+    "freeCancellation": "部分房价可免费取消",
+    "includedTitle": "价格包含",
+    "travelTax": "旅游税",
+    "bookNow": "立即预订",
+    "loading": "正在加载酒店…",
+    "notFound": "未找到酒店",
+    "tripadvisorRating": "TripAdvisor 评分 {rating}/5",
+    "tripadvisorReviews": "{count, plural, other {#条评价}}",
+    "readReviews": "TripAdvisor 上的评价",
+    "details": "酒店详情",
+    "amenitiesTitle": "设施",
+    "askAbout": "咨询房间",
+    "allIn": "全部酒店：{country}",
+    "photos": "酒店照片",
+    "metaFallback": "{name}，{city}：设施、包含项目，通过 Sayoda Travel 预订。"
+  },
+  "Destinations": {
+    "tabGeneral": "概况",
+    "tabVisa": "如何办理签证",
+    "tabTours": "固定团/跟团游",
+    "tabSights": "景点",
+    "tabHotels": "酒店",
+    "days": "天",
+    "viewTour": "查看线路",
+    "noTours": "该目的地暂无线路。",
+    "noSights": "暂无文章。",
+    "allSights": "全部景点",
+    "otherSights": "更多国家介绍"
+  },
+  "Consent": {
+    "title": "Cookie 同意",
+    "text": "我们使用 Cookie 进行访问统计和在线聊天。未经您同意，二者都不会加载。",
+    "more": "了解更多",
+    "accept": "接受",
+    "decline": "拒绝",
+    "change": "Cookie 设置"
+  },
+  "Privacy": {
+    "title": "隐私政策",
+    "intro": "本页说明 sayodatravel.com 收集哪些数据、为什么需要这些数据，以及您可以如何处理。",
+    "controllerTitle": "谁处理数据",
+    "controllerText": "数据由旅行社 {company} 处理。如对您的数据有任何疑问，请写信至 {email}。",
+    "controllerNoLicense": "公司信息公布在联系我们页面。",
+    "licenseLine": "旅行社经营许可证编号 {license}。",
+    "dataTitle": "我们收集什么",
+    "dataForms": "来自咨询表单——您的姓名、电话、电子邮件和留言。我们需要这些信息来回复您并准备旅游方案。依据是您本人的申请：没有这些信息我们无法回复。",
+    "dataAnalytics": "匿名访问统计——打开了哪些页面、使用哪种语言、从哪个网站访问。这能让我们了解网站上哪些内容容易找到，哪些不容易。",
+    "dataChat": "如果您使用在线聊天，我们会保存您的聊天消息。消息由回答您问题的客服阅读。",
+    "cookiesTitle": "Cookie",
+    "cookiesGa": "Google Analytics 4——行为统计。会设置 Cookie 并向 Google 发送数据。仅在您同意后加载。",
+    "cookiesTawk": "Tawk.to——在线聊天。会设置 Cookie，以便您在切换页面时保留对话。仅在您同意后加载。",
+    "cookiesOwn": "我们自己的访问计数器始终运行，但不设置 Cookie，也不会在您的设备上写入任何内容。它不保存您的 IP 地址：数据库只保存一个部分基于当天日期生成的不可逆指纹，因此不同日期的访问无法关联起来。IP 地址仅用于判断国家——保存的是两个字母的国家代码，地址本身此后不会在任何地方保留。",
+    "sharingTitle": "谁会收到数据",
+    "sharingText": "统计数据（经您同意）发送给 Google，聊天消息发送给 Tawk.to。网站上的咨询不会与任何人共享：只留在我们这里，仅用于回复您。",
+    "retentionTitle": "数据保存多久",
+    "retentionText": "咨询记录在与您合作及确认约定内容所需期间内保存。访问记录从一开始就是匿名的，并以汇总形式保存。Google 和 Tawk.to 的保存期限遵循其各自的规定。",
+    "rightsTitle": "您的权利",
+    "rightsText": "您可以随时要求获取您的数据副本、更正或删除数据，并撤回 Cookie 同意。请写信给我们，我们会回复。",
+    "changeTitle": "更改 Cookie 选择",
+    "changeText": "您的选择保存在此浏览器中。点击即可重新选择。",
+    "changeButton": "更改我的选择",
+    "changeDone": "完成——请在底部横幅中选择一个选项。",
+    "notice": "如果您不确定您的数据会被如何处理，请直接写信给我们，我们会用通俗的语言解释。"
+  },
+  "Blog": {
+    "categoryLabel": "类别",
+    "allCategories": "全部文章",
+    "nothingFound": "未找到内容。请尝试其他类别。",
+    "searchPlaceholder": "搜索文章",
+    "searchLabel": "搜索",
+    "foundCount": "找到：{count}",
+    "resetFilters": "重置",
+    "related": "相关文章"
+  },
+  "Search": {
+    "title": "搜索",
+    "placeholder": "线路、地点或文章",
+    "found": "“{query}”共找到 {count} 条结果",
+    "nothing": "未找到“{query}”的相关结果。请尝试更短的词。",
+    "allTours": "全部找到的线路",
+    "allBlogs": "全部找到的文章",
+    "suggestTitle": "从哪里开始",
+    "suggestText": "输入地点、线路或主题——我们会同时搜索线路和文章。",
+    "popular": "例如：",
+    "nothingHint": "请检查输入法并尝试更短的词——或者看看我们有什么：",
+    "goTours": "全部线路",
+    "goBlog": "全部文章"
+  },
+  "TourBadge": {
+    "bestseller": "热销",
+    "best_price": "最优价格",
+    "new": "新线路"
+  },
+  "Team": {
+    "title": "我们的团队",
+    "intro": "为您规划路线、准备邀请函并在阿什哈巴德迎接您的人。",
+    "viewProfile": "简介",
+    "close": "关闭",
+    "languages": "语言",
+    "experience": "经验",
+    "years": "{count, plural, other {#年}}",
+    "homeTitle": "谁将与您同行",
+    "homeText": "来自阿什哈巴德的本地团队：导游、经理和签证专员。我们介绍的线路都由我们亲自带领。",
+    "homeLink": "认识团队"
+  }
+}

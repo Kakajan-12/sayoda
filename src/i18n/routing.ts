@@ -1,7 +1,13 @@
 import {defineRouting} from 'next-intl/routing';
 
 export const routing = defineRouting({
-  locales: ['en', 'ru', 'tk'],
+  /*
+   * Порядок — порядок в переключателе языка. Немецкий, итальянский,
+   * китайский и японский добавлены в декабре 2026: тексты из базы для них
+   * лежат в столбцах *_de, *_it, *_zh, *_ja (миграции бэкенда 029 и 030).
+   * Сведения о каждом языке — в locales.ts.
+   */
+  locales: ['en', 'ru', 'tk', 'de', 'it', 'zh', 'ja'],
 
   defaultLocale: 'en',
 

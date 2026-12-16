@@ -8,6 +8,7 @@ import { Link } from "@/i18n/navigation";
 import { LuSearch } from "react-icons/lu";
 import { navbar, type HeaderCountry } from "./Header";
 import { routing } from "@/i18n/routing";
+import { localeInfo } from "@/i18n/locales";
 import { usePathname, useRouter } from "next/navigation";
 import { useLocale, useTranslations } from "next-intl";
 
@@ -26,16 +27,10 @@ const HeaderDrawer: React.FC<Props> = ({ onClose, countries = [] }) => {
 
   const currentLocale = location.split("/")[1];
   const switchLanguage = (newLocale: string) => {
-    const newPath = location.replace(
-        `/${currentLocale}`,
-        `/${newLocale === "tm" ? "tk" : newLocale}`
-    );
-    router.push(newPath);
+    router.push(location.replace(`/${currentLocale}`, `/${newLocale}`));
   };
 
-  const filteredlanguages = routing.locales
-      .filter((lang) => lang !== uselocale)
-      .map((lang) => (lang === "tk" ? "tm" : lang));
+  const filteredlanguages = routing.locales.filter((lang) => lang !== uselocale);
 
   const activeNav = location.replace(`/${uselocale}`, "") || "/";
 
@@ -127,7 +122,7 @@ const HeaderDrawer: React.FC<Props> = ({ onClose, countries = [] }) => {
           </Link>
 
           <div
-              className={`flex text-xl gap-4 items-center w-full rounded-3xl py-3 px-2 ${
+              className={`flex flex-wrap text-xl gap-x-5 gap-y-3 items-center w-full rounded-3xl py-3 px-2 ${
                   forLang ? "bg-sand" : ""
               }`}
           >
@@ -139,9 +134,11 @@ const HeaderDrawer: React.FC<Props> = ({ onClose, countries = [] }) => {
                       switchLanguage(items);
                       setForLang(false);
                     }}
+                    lang={localeInfo(items).intl}
+                    title={localeInfo(items).native}
                     className="text-white cursor-pointer"
                 >
-                  {items.toUpperCase()}
+                  {localeInfo(items).label}
                 </p>
             ))}
           </div>

@@ -1,0 +1,560 @@
+{
+  "Seo": {
+    "home": {
+      "title": "Reisen nach Turkmenistan — Darvaza, Aschgabat & das antike Merw",
+      "description": "Lizenzierter turkmenischer Reiseveranstalter. Gruppen- und Privatreisen zum Gaskrater Darvaza, nach Aschgabat, Merw und Kunya-Urgench, mit Visaunterstützung und Einladungsschreiben (LOI). Preise ab 586 $."
+    },
+    "tours": {
+      "title": "Turkmenistan-Reisen & Preise",
+      "description": "Gruppen- und Privatreisen durch Turkmenistan und Zentralasien — Routen, Dauer und Preise pro Person. Direkt bei einem Veranstalter vor Ort in Aschgabat buchen."
+    },
+    "blog": {
+      "title": "Reiseführer Turkmenistan",
+      "description": "Artikel über Turkmenistan für Reisende: der Gaskrater Darvaza, das antike Merw, Nisa, Kow-Ata, der Yangykala-Canyon und die turkmenische Kultur."
+    },
+    "about": {
+      "title": "Über Sayoda Travel — Reiseveranstalter vor Ort in Aschgabat",
+      "description": "Sayoda Travel ist ein lizenzierter Incoming-Reiseveranstalter mit Sitz in Aschgabat. Wir kümmern uns um Visaunterstützung, Reiseleiter, Transport und Unterkünfte in ganz Turkmenistan."
+    },
+    "contacts": {
+      "title": "Kontakt zu einem Reiseveranstalter in Turkmenistan",
+      "description": "Erreichen Sie Sayoda Travel in Aschgabat per Telefon, E-Mail oder WhatsApp. Wir beantworten Reise- und Visaanfragen innerhalb eines Werktages."
+    },
+    "hotels": {
+      "title": "Hotels in Turkmenistan",
+      "description": "Hotels, mit denen wir in ganz Turkmenistan zusammenarbeiten — Aschgabat, Mary, Türkmenabat und Daschoguz. Im Reisepaket enthalten oder separat buchbar."
+    },
+    "destination": {
+      "title": "Reisen nach {country} — Routen, Preise und Visum",
+      "description": "Reisen nach {country} mit einem lizenzierten Veranstalter: Gruppen- und Privatrouten, Hotels, Visaunterstützung und Einladungsschreiben."
+    },
+    "tourFallbackDescription": "Geführte Reise durch Turkmenistan mit Sayoda Travel, einem lizenzierten Veranstalter vor Ort. Visaunterstützung und Einladungsschreiben inklusive.",
+    "days": "{count, plural, one {# Tag} other {# Tage}}",
+    "search": {
+      "title": "Suche",
+      "description": "Reisen und Artikel über Turkmenistan und Zentralasien durchsuchen."
+    },
+    "turkmenistanVisa": {
+      "title": "Visum für Turkmenistan und Einladungsschreiben (LOI)",
+      "description": "So erhalten Sie ein Touristenvisum für Turkmenistan: Einladungsschreiben, Bearbeitungszeiten, Botschaften in Aschgabat und im Ausland sowie die Grenzübergänge. Erstellt von einem lizenzierten Veranstalter in Aschgabat."
+    },
+    "destinationTab": {
+      "tours": {
+        "title": "Reisen nach {country} — Routen und Preise",
+        "heading": "Reisen nach {country}",
+        "description": "Gruppen- und Privatreisen nach {country}: Programme Tag für Tag, Dauer, Abreisetermine und Preis pro Person. Direkt bei einem lizenzierten Veranstalter vor Ort gebucht."
+      },
+      "hotels": {
+        "title": "Hotels in {country} — wo übernachten",
+        "heading": "Hotels in {country}",
+        "description": "Hotels in {country}, die wir für unsere Reisenden buchen — im Stadtzentrum, Mittel- und Oberklasse. Im Reisepaket enthalten oder einzeln buchbar."
+      },
+      "sights": {
+        "title": "Sehenswertes in {country} — die wichtigsten Orte",
+        "heading": "Sehenswürdigkeiten in {country}",
+        "description": "Was man in {country} sehen sollte: Wahrzeichen, antike Städte, Wüsten und Berge, beschrieben von einem lizenzierten Reiseveranstalter vor Ort."
+      },
+      "visa": {
+        "title": "Visum für {country} — Regeln und Einladung",
+        "heading": "Visum für {country}: so beantragen Sie es",
+        "description": "So erhalten Sie ein Visum für {country}: Unterlagen, Einladungsschreiben, Bearbeitungszeit, Botschaften und Grenzübergänge. Erstellt von einem lizenzierten Veranstalter."
+      }
+    },
+    "booking": {
+      "title": "Eine Reise nach Turkmenistan buchen",
+      "description": "Senden Sie Sayoda Travel eine Buchungsanfrage: Wählen Sie eine Reise, nennen Sie Termine und Gruppengröße. Wir antworten innerhalb eines Werktages mit Programm und Preisen."
+    }
+  },
+  "Contact": {
+    "whatsappLabel": "Schreiben Sie uns auf WhatsApp",
+    "whatsappPrefill": "Hallo! Ich habe eine Frage zu einer Reise nach Turkmenistan.",
+    "whatsappTour": "Hallo! Ich interessiere mich für diese Reise: {tour}. Können Sie mir etwas zu Terminen und freien Plätzen sagen?",
+    "askOnWhatsapp": "Auf WhatsApp fragen"
+  },
+  "Home": {
+    "h1": "Reisen nach Turkmenistan — Darvaza, Aschgabat & das antike Merw",
+    "subtitle": "Ein lizenzierter Reiseveranstalter vor Ort in Aschgabat. Wir kümmern uns um Einladungsschreiben, Visum, Reiseleiter und Transport — Sie reisen einfach.",
+    "cta": "Touren & Preise ansehen",
+    "ctaPlan": "Meine Reise planen",
+    "priceTitle": "Was kostet eine Reise nach Turkmenistan?",
+    "priceLead": "Unten stehen die niedrigsten Preise für jede Reisedauer. Jede Reiseseite zeigt ihren eigenen Preis und was darin enthalten ist.",
+    "priceFrom": "ab",
+    "priceShort": "3 Tage",
+    "priceMid": "4–5 Tage",
+    "priceLong": "6 Tage und länger",
+    "pricePerPerson": "pro Person",
+    "priceIncluded": "In der Regel enthalten",
+    "priceExcluded": "Nicht enthalten",
+    "priceNote": "Die genaue Liste steht auf der Seite jeder Reise.",
+    "priceCta": "Alle Reisen und Preise ansehen",
+    "priceIncludedItems": [
+      "Einladungsschreiben, Registrierung und Genehmigungen",
+      "Hotels entlang der Route, Zelte, wo das Programm es vorsieht",
+      "Reiseleiter für die gesamte Route",
+      "Transport und Transfers, von Flughafen zu Flughafen",
+      "Inlandsflüge, wenn sie im Programm enthalten sind",
+      "Vollpension: Frühstück, Mittag- und Abendessen",
+      "Eintritt in Museen und Denkmäler"
+    ],
+    "priceExcludedItems": [
+      "Internationale Flüge",
+      "Visagebühr und Migrationsgebühr",
+      "Reiseversicherung",
+      "Einzelzimmerzuschlag",
+      "Persönliche Ausgaben und Trinkgelder"
+    ]
+  },
+  "Common": {
+    "noTours": "Keine Reisen gefunden",
+    "noTestimonials": "Noch keine Bewertungen",
+    "emptyGallery": "Die Galerie ist leer",
+    "loadError": "Etwas ist schiefgelaufen. Bitte laden Sie die Seite neu oder kontaktieren Sie uns direkt.",
+    "loading": "Wird geladen…",
+    "noText": "Beschreibung folgt in Kürze.",
+    "close": "Schließen",
+    "prev": "Zurück",
+    "next": "Weiter",
+    "zoomIn": "Vergrößern",
+    "zoomOut": "Verkleinern",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden"
+  },
+  "SectionTitle": {
+    "popular": "Beliebte Reisen",
+    "blogs": "Reiseführer",
+    "itinerary": "Reiseprogramm",
+    "includnesses": "Was ist enthalten und was nicht?",
+    "gallery": "Galerie",
+    "map": "Karte",
+    "why": "Warum mit Sayoda Travel reisen?",
+    "how": "So arbeiten wir",
+    "testimonial": "Bewertungen",
+    "similar": "Ähnliche Reisen",
+    "highlights": "Höhepunkte der Reise",
+    "tours": "Reisen",
+    "video": "Video"
+  },
+  "Header": {
+    "main": "Startseite",
+    "tours": "Reisen",
+    "about": "Über uns",
+    "blog": "Reiseführer",
+    "contact": "Kontakt",
+    "destinations": "Reiseziele",
+    "search": "Suche"
+  },
+  "Footer": {
+    "location": "Adresse",
+    "phone": "Telefon",
+    "email": "E-Mail",
+    "usefulTitle": "Nützliche Links",
+    "destinationsTitle": "Reiseziele",
+    "ourTitle": "Unsere Leistungen",
+    "license": "Reiseveranstalterlizenz",
+    "useful": [
+      "Über uns",
+      "Reiseführer",
+      "Kontakt"
+    ],
+    "our": [
+      "Reisen",
+      "Hotels",
+      "Reise anfragen"
+    ],
+    "privacyLink": "Datenschutzerklärung"
+  },
+  "Blogs": {
+    "learn": "Mehr erfahren",
+    "all": "Alle Artikel",
+    "blogs": "Reiseführer Turkmenistan",
+    "date": "Datum"
+  },
+  "Trust": {
+    "licensed": "Lizenzierter Reiseveranstalter",
+    "license": "Lizenz",
+    "since": "Tätig seit {year}",
+    "local": "Unser eigenes Team in Aschgabat",
+    "visa": "Einladung und Visum übernehmen wir",
+    "guides": "Reiseleiter auf Russisch, Englisch und Turkmenisch"
+  },
+  "VisaBlock": {
+    "title": "Visum für Turkmenistan und Einladungsschreiben",
+    "text": "Ein Touristenvisum für Turkmenistan wird nur mit einem Einladungsschreiben eines lizenzierten Veranstalters vor Ort erteilt. Die Einladung besorgen wir selbst: Sie schicken eine Passkopie und das Antragsformular, um den Rest kümmern wir uns.",
+    "cta": "So bekommen Sie das Visum",
+    "steps": [
+      "Wählen Sie eine Reise und stimmen Sie die Termine mit uns ab.",
+      "Senden Sie eine Passkopie und das ausgefüllte Antragsformular.",
+      "Sie erhalten das genehmigte Einladungsschreiben — meist innerhalb von 2–3 Wochen.",
+      "Holen Sie das Visum bei der Botschaft oder bei der Ankunft am Flughafen Aschgabat ab."
+    ]
+  },
+  "Faq": {
+    "title": "Häufig gestellte Fragen"
+  },
+  "HomeLead": {
+    "title": "Planen Sie Ihre Reise",
+    "text": "Sagen Sie uns, wohin und wann Sie reisen möchten. Wir antworten innerhalb eines Werktages — mit Programm, Preis und einer Liste dessen, was Sie für das Visum brauchen.",
+    "subject": "Anfrage von der Startseite",
+    "phone": "Telefon oder WhatsApp (optional)",
+    "message": "Wohin und wann möchten Sie reisen?",
+    "btn": "Anfrage senden"
+  },
+  "Filter": {
+    "all-types": "Alle Arten",
+    "all-categories": "Alle Kategorien",
+    "all-locations": "Alle Länder",
+    "reset": "Filter zurücksetzen",
+    "search": "Suchen",
+    "filter": "Filter",
+    "close": "Schließen",
+    "group-type": "Reiseart",
+    "group-category": "Format",
+    "group-location": "Land",
+    "duration": "Dauer",
+    "days_1_5": "1–5 Tage",
+    "days_6_10": "6–10 Tage",
+    "days_11": "11+ Tage"
+  },
+  "Explore": {
+    "title": "Entdecken Sie das Herz Zentralasiens",
+    "desc": "Wir sind ein leidenschaftliches Team von Reiseexperten, das unvergessliche Reisen durch eines der geheimnisvollsten und faszinierendsten Länder Zentralasiens gestaltet. Von den antiken Ruinen von Merw bis zum faszinierenden Gaskrater Darvaza schaffen wir einzigartige Erlebnisse, die Geschichte, Kultur und Abenteuer verbinden.",
+    "secTitle": "Was wir bieten",
+    "offers": [
+      "Exklusive Reisen nach Turkmenistan, Usbekistan, Tadschikistan, Kasachstan und Kirgisistan.",
+      "Kultur- und Geschichtsreisen entlang der legendären Seidenstraße.",
+      "Abenteuerreisen durch atemberaubende Berge, Wüsten und antike Städte."
+    ]
+  },
+  "TourPerPage": {
+    "from": "Ab",
+    "perPerson": "pro Person",
+    "available": "Verfügbar",
+    "category": "Kategorie",
+    "notes": "Wichtige Hinweise",
+    "destinations": "Reiseziele",
+    "duration": "Dauer",
+    "languages": "Sprachen",
+    "tour": "Reiseart",
+    "dates": "Termine & Verfügbarkeit",
+    "include": "Enthalten",
+    "notincluded": "Nicht enthalten",
+    "whats": "Was ist enthalten und was nicht?",
+    "price": "Preis",
+    "days": "{count, plural, one {# Tag} other {# Tage}}",
+    "lang": "Sprache",
+    "day": "Tag",
+    "dayNumber": "Tag {n}",
+    "overview": "Überblick",
+    "routeOnMap": "Route auf der Karte",
+    "seatsLeft": "{count, plural, one {noch # Platz} other {noch # Plätze}}",
+    "seatsAvailable": "Plätze frei",
+    "soldOut": "Ausgebucht",
+    "closedForBooking": "Buchung geschlossen",
+    "departureDate": "Abreisedatum",
+    "chooseDeparture": "Wählen Sie ein Abreisedatum, und wir bestätigen die Verfügbarkeit",
+    "showMap": "Karte anzeigen",
+    "showMapNote": "Die Karte wird von Google geladen",
+    "groupSize": "Gruppengröße",
+    "showVideo": "Video abspielen",
+    "showVideoNote": "Das Video wird von YouTube geladen"
+  },
+  "About": {
+    "title": "Über Sayoda Travel — Reiseveranstalter in Aschgabat",
+    "text": "Sayoda Travel ist ein lizenzierter Incoming-Reiseveranstalter mit Sitz in Aschgabat. Wir erstellen das Einladungsschreiben und kümmern uns um die Visaunterstützung, organisieren Reiseleiter, Transport und Hotels und führen die Routen selbst durch — den Gaskrater Darvaza, das antike Merw, Nisa, Kunya-Urgench und den Yangykala-Canyon. Reisen durch Usbekistan, Kasachstan, Kirgisistan und Tadschikistan setzen dieselbe Reise fort, wenn Sie mehr von Zentralasien sehen möchten.",
+    "whyTitle": "Warum mit einem Veranstalter vor Ort buchen",
+    "whyCardTitle": [
+      "Die Einladung kommt von uns",
+      "Genehmigungen sind Teil der Route",
+      "Die Reiseleiter leben hier"
+    ],
+    "whyCardText": [
+      "Ohne Einladungsschreiben wird kein turkmenisches Touristenvisum erteilt, und beantragen kann es nur ein lizenzierter Veranstalter vor Ort. Wir erstellen es selbst: Sie schicken eine Passkopie und das Formular, um den Rest kümmern wir uns.",
+      "Für Darvaza, die Grenzzonen und einige Orte müssen Unterlagen im Voraus beschafft werden. Wir planen das in die Route ein, statt Sie erst am Kontrollpunkt davon erfahren zu lassen.",
+      "Unsere Reiseleiter leben in Turkmenistan und werden nicht für die Saison eingeflogen. Sie wissen, welche Straße nach dem Regen befahrbar ist, wann der Krater am schönsten aussieht und wo man in Mary gut isst."
+    ],
+    "factsTitle": "Sayoda Travel in Zahlen",
+    "factSince": "Tätig seit",
+    "factTeam": "Menschen im Team",
+    "factTravellers": "Betreute Reisende",
+    "factLanguages": "Sprachen der Reiseleiter",
+    "factLicence": "Reiseveranstalterlizenz",
+    "ctaTitle": "Planen Sie Ihre Reise nach Turkmenistan",
+    "ctaText": "Nennen Sie uns Ihre Termine und was Sie sehen möchten. Wir antworten mit einer Route und einem Preis pro Person.",
+    "ctaTours": "Reisen ansehen",
+    "ctaContact": "Kontakt aufnehmen"
+  },
+  "Services": {
+    "provide": "Was wir tun",
+    "text": "Alles, was eine Reise nach Turkmenistan braucht, aus einer Hand:",
+    "cardtitle": [
+      "Visaunterstützung und Einladung",
+      "Geführte Reisen",
+      "Transport und Hotels",
+      "Individuelle Routen"
+    ],
+    "cardtext": [
+      "Wir erstellen das Einladungsschreiben, reichen es ein und begleiten Sie bei der Abholung des Visums an der Botschaft oder bei der Ankunft in Aschgabat.",
+      "Gruppenreisen zu festen Terminen und Privatreisen zu Ihren Terminen, mit einem Reiseleiter vor Ort, der Ihre Sprache spricht.",
+      "Fahrzeuge und Fahrer für die ganze Route, Hotels in Aschgabat, Mary und Daschoguz sowie Nächte im Wüstencamp in Darvaza.",
+      "Nennen Sie uns Termine, Interessen und Tempo — wir bauen die Route danach, Nachbarländer inklusive."
+    ]
+  },
+  "Why": {
+    "cardtitle": [
+      "Lizenzierter Veranstalter vor Ort",
+      "Wir besorgen Ihre Einladung",
+      "Privat- und Gruppenreisen",
+      "Reiseleiter und Fahrer von hier",
+      "Hotels, die wir selbst prüfen",
+      "Antworten auf WhatsApp",
+      "Die Route passt sich Ihnen an",
+      "Keine versteckten Kosten"
+    ],
+    "cardtext": [
+      "Eigene Lizenz und ein Büro in Aschgabat — wir sind kein Wiederverkäufer, der über Zwischenhändler arbeitet.",
+      "Ohne Einladungsschreiben gibt es kein turkmenisches Visum. Wir erstellen es und reichen es für Sie ein.",
+      "Schließen Sie sich einer festen Gruppenreise an oder reisen Sie mit Ihrer eigenen Gruppe in Ihrem Tempo.",
+      "Turkmenische Reiseleiter, die die Geschichte kennen, und Fahrer, die die Straßen kennen.",
+      "Wir wählen und prüfen die Hotels selbst, statt sie aus einem Katalog zu nehmen.",
+      "Schreiben Sie uns, und ein Mensch in Aschgabat antwortet — auf Englisch oder Russisch.",
+      "Termine, Hotels, Tempo, zusätzliche Stopps: Jedes Programm lässt sich für Sie umbauen.",
+      "Was enthalten ist und was nicht, steht vollständig auf jeder Reiseseite."
+    ]
+  },
+  "Work": {
+    "cardtitle": [
+      "Wählen Sie Ihr Reiseziel und Ihr Reisepaket",
+      "Gestalten Sie Ihre Reise individuell",
+      "Unkompliziert buchen"
+    ],
+    "cardtext": [
+      "Stöbern Sie in den fertigen Programmen im Bereich Reisen: Jedes zeigt Route, Dauer, Sprachen der Reiseleiter und den Preis pro Person. Wenn nichts passt, schreiben Sie uns, und wir schlagen Optionen für Ihre Termine vor.",
+      "Nicht alle Reisenden sind gleich! Unser Team hilft Ihnen, Ihre Route anzupassen — Aktivitäten, Unterkünfte und Reisedaten nach Ihren Wünschen. Sie möchten zusätzliche Tage einplanen oder einen besonderen Ort besuchen? Kein Problem.",
+      "Sobald Ihre Route feststeht, bestätigen wir die Buchung sofort. Bleiben Fragen offen, schreiben Sie uns einfach auf WhatsApp oder per E-Mail."
+    ]
+  },
+  "Discover": {
+    "title": "Reisen nach Turkmenistan und Zentralasien",
+    "text": "Entdecken Sie ausgewählte Reisen durch Turkmenistan, Usbekistan, Tadschikistan, Kirgisistan und Kasachstan. Ob Kulturerbe, atemberaubende Landschaften oder spannende Abenteuer — bei uns finden Sie die passende Route!",
+    "des": "Reiseziele",
+    "tour": "Reiseart",
+    "travel": "Reisestil",
+    "btnSearch": "Suchen"
+  },
+  "Unveiling": {
+    "title": "Reiseführer Turkmenistan — Artikel und Tipps",
+    "text": "Entdecken Sie ausgewählte Reisen durch Turkmenistan, Usbekistan, Tadschikistan, Kirgisistan und Kasachstan. Ob Kulturerbe, atemberaubende Landschaften oder spannende Abenteuer — bei uns finden Sie die passende Route!"
+  },
+  "ContactUs": {
+    "title": "Kontakt zu Sayoda Travel in Aschgabat",
+    "cardtitle": [
+      "Unsere Adresse",
+      "Schreiben Sie uns",
+      "Rufen Sie uns an"
+    ],
+    "cardtext": [
+      "Aschgabat, Turkmenistan"
+    ],
+    "Iname": "Name",
+    "Iemail": "E-Mail",
+    "Isubject": "Betreff",
+    "Imessage": "Nachricht",
+    "btn": "Nachricht senden",
+    "successTitle": "Nachricht gesendet!",
+    "successMessage": "Vielen Dank für Ihre Nachricht. Wir melden uns so schnell wie möglich.",
+    "close": "Schließen",
+    "detailsTitle": "So erreichen Sie uns",
+    "labelAddress": "Büro",
+    "labelPhone": "Telefon",
+    "labelEmail": "E-Mail",
+    "labelWhatsapp": "WhatsApp",
+    "labelInstagram": "Instagram",
+    "labelHours": "Öffnungszeiten",
+    "labelReply": "Antwortzeit",
+    "labelLanguages": "Wir sprechen",
+    "hoursNote": "Ortszeit Aschgabat, UTC+5",
+    "replyValue": "Innerhalb von {hours} Stunden an Werktagen",
+    "includeTitle": "Was in Ihre Nachricht gehört",
+    "includeText": "Je mehr davon Sie gleich mitschicken, desto schneller erhalten Sie eine Route und einen Preis statt einer Runde Rückfragen.",
+    "includeItems": [
+      "Ihre Termine oder den Monat, falls die Daten noch nicht feststehen.",
+      "Wie viele Personen reisen und ob Kinder dabei sind.",
+      "Was Sie sehen möchten — den Krater, die antiken Städte, den Canyon oder alles zusammen.",
+      "Ihre Staatsangehörigkeit: Die Einladung wird anhand des Reisepasses erstellt."
+    ],
+    "formTitle": "Schreiben Sie uns",
+    "mapTitle": "Unser Büro auf der Karte",
+    "days": {
+      "Mo": "Mo",
+      "Tu": "Di",
+      "We": "Mi",
+      "Th": "Do",
+      "Fr": "Fr",
+      "Sa": "Sa",
+      "Su": "So"
+    }
+  },
+  "Visa": {
+    "turkmenVisa": "Turkmenisches Visum",
+    "embassiesIn": "Botschaften in Turkmenistan",
+    "embassiesAbroad": "Botschaften im Ausland",
+    "crossingBorders": "Grenzübergänge",
+    "institutionName": "Name der Vertretung",
+    "head": "Leitung",
+    "position": "Funktion",
+    "contactInfo": "Kontaktdaten",
+    "embassiesInText": "Informationen über die in Turkmenistan akkreditierten ausländischen Botschaften und Konsulate werden hier in Kürze veröffentlicht.",
+    "crossingBordersText": "Ausführliche Informationen zu Grenzübergängen und Formalitäten finden Sie im Abschnitt „Turkmenisches Visum“."
+  },
+  "Booking": {
+    "bookings": "Buchung",
+    "send": "Anfrage senden",
+    "title": "Bereit, Zentralasien zu entdecken? Ihre Traumreise ist schnell gebucht!",
+    "contact": "Kontaktdaten",
+    "tour": "Reisedetails",
+    "Iemail": "E-Mail",
+    "Iname": "Vorname",
+    "Isurname": "Nachname",
+    "Icountry": "Staatsangehörigkeit",
+    "Iphone": "Telefon (+Vorwahl)",
+    "Itravelers": "Reisende",
+    "Icomment": "Kommentare und weitere Informationen",
+    "subtitle": "Füllen Sie das Formular aus — wir antworten innerhalb eines Werktages und senden das Programm mit Preisen.",
+    "yourTour": "Gewählte Reise",
+    "sectionTrip": "Zur Reise",
+    "optional": "optional",
+    "requiredNote": "Über die mit Sternchen markierten Felder antworten wir Ihnen — der Rest hilft uns, genauer zu kalkulieren.",
+    "successMsg": "Ihre Anfrage wurde gesendet. Wir antworten innerhalb eines Werktages.",
+    "errorMsg": "Die Anfrage konnte nicht gesendet werden. Bitte versuchen Sie es erneut oder schreiben Sie uns auf WhatsApp.",
+    "datePlaceholder": "Datum wählen",
+    "dateClear": "Löschen",
+    "datePrevMonth": "Vorheriger Monat",
+    "dateNextMonth": "Nächster Monat",
+    "dateDialog": "Abreisedatum wählen",
+    "sendingTitle": "Ihre Anfrage wird gesendet…",
+    "sendingMsg": "Einen Moment — bitte schließen Sie dieses Fenster nicht.",
+    "successTitle": "Anfrage gesendet",
+    "errorTitle": "Die Anfrage wurde nicht gesendet",
+    "close": "Schließen",
+    "retry": "Erneut versuchen"
+  },
+  "NotFound": {
+    "title": "Seite nicht gefunden",
+    "description": "Die gesuchte Seite existiert leider nicht oder wurde verschoben.",
+    "home": "Zur Startseite"
+  },
+  "Hotels": {
+    "title": "Hotels in Turkmenistan",
+    "all": "Alle",
+    "reviews": "Bewertungen",
+    "safeStays": "Sicherer und hygienischer Aufenthalt",
+    "freeBreakfast": "Kostenloses Frühstück",
+    "kidsPlayArea": "Kinderspielbereich",
+    "freeParking": "Kostenlose Parkplätze",
+    "freeWifi": "Kostenloses WLAN",
+    "freeCancellation": "Kostenlose Stornierung bei ausgewählten Tarifen",
+    "includedTitle": "Im Preis enthalten",
+    "travelTax": "Tourismusabgabe",
+    "bookNow": "Jetzt buchen",
+    "loading": "Hotels werden geladen…",
+    "notFound": "Keine Hotels gefunden",
+    "tripadvisorRating": "{rating} von 5 auf TripAdvisor",
+    "tripadvisorReviews": "{count, plural, one {# Bewertung} other {# Bewertungen}}",
+    "readReviews": "Bewertungen auf TripAdvisor",
+    "details": "Hoteldetails",
+    "amenitiesTitle": "Ausstattung",
+    "askAbout": "Nach Zimmern fragen",
+    "allIn": "Alle Hotels: {country}",
+    "photos": "Hotelfotos",
+    "metaFallback": "{name}, {city}: Ausstattung, Leistungen, Buchung über Sayoda Travel."
+  },
+  "Destinations": {
+    "tabGeneral": "Allgemeine Informationen",
+    "tabVisa": "So bekommen Sie ein Visum",
+    "tabTours": "Gruppenreisen",
+    "tabSights": "Sehenswürdigkeiten",
+    "tabHotels": "Hotels",
+    "days": "Tage",
+    "viewTour": "Zur Reise",
+    "noTours": "Für dieses Reiseziel gibt es noch keine Reisen.",
+    "noSights": "Noch keine Artikel vorhanden.",
+    "allSights": "Alle Sehenswürdigkeiten",
+    "otherSights": "Mehr über das Land"
+  },
+  "Consent": {
+    "title": "Cookie-Einwilligung",
+    "text": "Wir verwenden Cookies für Besuchsstatistiken und für den Chat. Beides wird ohne Ihre Einwilligung nicht geladen.",
+    "more": "Mehr erfahren",
+    "accept": "Akzeptieren",
+    "decline": "Ablehnen",
+    "change": "Cookie-Einstellungen"
+  },
+  "Privacy": {
+    "title": "Datenschutzerklärung",
+    "intro": "Diese Seite erklärt, welche Daten sayodatravel.com erhebt, wofür sie benötigt werden und was Sie dagegen tun können.",
+    "controllerTitle": "Wer die Daten verarbeitet",
+    "controllerText": "Die Daten verarbeitet der Reiseveranstalter {company}. Bei Fragen zu Ihren Daten schreiben Sie an {email}.",
+    "controllerNoLicense": "Die Unternehmensangaben finden Sie auf der Kontaktseite.",
+    "licenseLine": "Reiseveranstalterlizenz Nr. {license}.",
+    "dataTitle": "Was wir erheben",
+    "dataForms": "Aus dem Anfrageformular — Ihren Namen, Ihre Telefonnummer, E-Mail-Adresse und Nachricht. Wir brauchen sie, um zu antworten und ein Reiseangebot zu erstellen. Grundlage ist Ihre eigene Anfrage: Ohne diese Angaben können wir nicht antworten.",
+    "dataAnalytics": "Anonyme Besuchsstatistik — welche Seiten aufgerufen werden, in welcher Sprache und von welcher Website Sie kamen. So sehen wir, was auf der Website leicht zu finden ist und was nicht.",
+    "dataChat": "Ihre Chatnachrichten, wenn Sie den Chat nutzen. Sie werden von dem Mitarbeiter gelesen, der Ihre Fragen beantwortet.",
+    "cookiesTitle": "Cookies",
+    "cookiesGa": "Google Analytics 4 — Nutzungsstatistik. Setzt Cookies und sendet Daten an Google. Wird nur nach Ihrer Einwilligung geladen.",
+    "cookiesTawk": "Tawk.to — der Live-Chat. Setzt Cookies, damit Ihr Gespräch beim Wechsel zwischen Seiten erhalten bleibt. Wird nur nach Ihrer Einwilligung geladen.",
+    "cookiesOwn": "Unser eigener Besuchszähler läuft immer, setzt aber keine Cookies und speichert nichts auf Ihrem Gerät. Ihre IP-Adresse wird nicht gespeichert: Die Datenbank enthält einen unumkehrbaren Fingerabdruck, der teilweise auf dem aktuellen Datum beruht, sodass Ihre Besuche an verschiedenen Tagen nicht miteinander verknüpft werden können. Die Adresse dient nur dazu, das Land zu ermitteln — gespeichert wird ein zweibuchstabiger Ländercode, die Adresse selbst wird danach nirgends aufbewahrt.",
+    "sharingTitle": "Wer die Daten erhält",
+    "sharingText": "Statistiken gehen (mit Ihrer Einwilligung) an Google, Chatnachrichten an Tawk.to. Anfragen von der Website geben wir an niemanden weiter: Sie bleiben bei uns und dienen nur dazu, Ihnen zu antworten.",
+    "retentionTitle": "Wie lange Daten gespeichert werden",
+    "retentionText": "Anfragen werden aufbewahrt, solange sie für die Zusammenarbeit mit Ihnen und die Bestätigung des Vereinbarten nötig sind. Besuchsdaten sind von Anfang an anonym und werden zusammengefasst gespeichert. Die Speicherung bei Google und Tawk.to richtet sich nach deren eigenen Regeln.",
+    "rightsTitle": "Ihre Rechte",
+    "rightsText": "Sie können eine Kopie Ihrer Daten, deren Berichtigung oder Löschung verlangen und Ihre Cookie-Einwilligung jederzeit widerrufen. Schreiben Sie uns, und wir antworten.",
+    "changeTitle": "Cookie-Auswahl ändern",
+    "changeText": "Ihre Auswahl ist in diesem Browser gespeichert. Klicken Sie, um neu zu wählen.",
+    "changeButton": "Auswahl ändern",
+    "changeDone": "Erledigt — wählen Sie eine Option im Banner unten.",
+    "notice": "Wenn Sie unsicher sind, was mit Ihren Daten geschieht, schreiben Sie uns einfach, und wir erklären es in klaren Worten."
+  },
+  "Blog": {
+    "categoryLabel": "Kategorie",
+    "allCategories": "Alle Artikel",
+    "nothingFound": "Nichts gefunden. Versuchen Sie eine andere Kategorie.",
+    "searchPlaceholder": "Artikel durchsuchen",
+    "searchLabel": "Suche",
+    "foundCount": "Gefunden: {count}",
+    "resetFilters": "Zurücksetzen",
+    "related": "Ähnliche Artikel"
+  },
+  "Search": {
+    "title": "Suche",
+    "placeholder": "Eine Reise, ein Ort oder ein Artikel",
+    "found": "{count} Treffer für „{query}“",
+    "nothing": "Keine Treffer für „{query}“. Versuchen Sie ein kürzeres Wort.",
+    "allTours": "Alle gefundenen Reisen",
+    "allBlogs": "Alle gefundenen Artikel",
+    "suggestTitle": "Womit anfangen",
+    "suggestText": "Geben Sie einen Ort, eine Reise oder ein Thema ein — wir durchsuchen Reisen und Artikel gleichzeitig.",
+    "popular": "Zum Beispiel:",
+    "nothingHint": "Prüfen Sie die Tastaturbelegung und versuchen Sie ein kürzeres Wort — oder sehen Sie sich an, was wir haben:",
+    "goTours": "Alle Reisen",
+    "goBlog": "Alle Artikel"
+  },
+  "TourBadge": {
+    "bestseller": "Bestseller",
+    "best_price": "Bester Preis",
+    "new": "Neu"
+  },
+  "Team": {
+    "title": "Unser Team",
+    "intro": "Die Menschen, die Ihre Route planen, Ihr Einladungsschreiben vorbereiten und Sie in Aschgabat empfangen.",
+    "viewProfile": "Profil",
+    "close": "Schließen",
+    "languages": "Sprachen",
+    "experience": "Erfahrung",
+    "years": "{count, plural, one {# Jahr} other {# Jahre}}",
+    "homeTitle": "Wer mit Ihnen reist",
+    "homeText": "Ein Team vor Ort aus Aschgabat: Reiseleiter, Manager und Visaspezialisten. Die Routen, von denen wir erzählen, führen wir selbst durch.",
+    "homeLink": "Das Team kennenlernen"
+  }
+}

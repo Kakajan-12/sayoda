@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { localeInfo } from "@/i18n/locales";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import BlogsCards from "@/components/home/BlogsCards";
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
@@ -47,7 +48,7 @@ export async function generateMetadata({
     openGraph: {
       type: "website",
       siteName: SITE_NAME,
-      locale,
+      locale: localeInfo(locale).og,
       url: alternates.canonical,
       title: t("home.title"),
       description: t("home.description"),

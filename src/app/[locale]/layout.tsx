@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { localeInfo } from "@/i18n/locales";
 import "./globals.css";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
@@ -48,7 +49,7 @@ export async function generateMetadata({
     openGraph: {
       type: "website",
       siteName: SITE_NAME,
-      locale,
+      locale: localeInfo(locale).og,
       url: alternatesFor(locale).canonical,
       title: t("home.title"),
       description: t("home.description"),
@@ -127,7 +128,7 @@ export default async function RootLayout({
   );
 
   return (
-    <html lang={locale}>
+    <html lang={localeInfo(locale).intl}>
       <Providers>
         <NextIntlClientProvider>
           <BodyWrapper>

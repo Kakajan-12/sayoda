@@ -28,6 +28,7 @@ import { makeFalse, makeToggle } from "@/store/drawerSlice";
 import { ComfortaFont } from "@/components/ui/Fonts";
 import { useLocale, useTranslations } from "next-intl";
 import { routing } from "@/i18n/routing";
+import { localeInfo } from "@/i18n/locales";
 import { BASE_API_URL } from "@/i18n/api";
 import { RxHamburgerMenu } from "react-icons/rx";
 import {
@@ -181,16 +182,10 @@ export default function Header({ countries = [] }: { countries?: HeaderCountry[]
   }, [location]);
 
   const switchLanguage = (newLocale: string) => {
-    const newPath = location.replace(
-      `/${currentLocale}`,
-      `/${newLocale === "tm" ? "tk" : newLocale}`,
-    );
-    router.push(newPath);
+    router.push(location.replace(`/${currentLocale}`, `/${newLocale}`));
   };
 
-  const filteredLanguages = routing.locales
-    .filter((lang) => lang !== uselocale)
-    .map((lang) => (lang === "tk" ? "tm" : lang));
+  const filteredLanguages = routing.locales.filter((lang) => lang !== uselocale);
 
   const activeNav = location.replace(`/${uselocale}`, "") || "/";
 
@@ -451,26 +446,30 @@ export default function Header({ countries = [] }: { countries?: HeaderCountry[]
                 ref={langRef}
                 onClick={() => setIsLangOpen((prev) => !prev)}
               >
-                <p>
-                  {currentLocale.includes("tk")
-                    ? "TM"
-                    : currentLocale.toUpperCase()}
-                </p>
+                <p>{localeInfo(uselocale).label}</p>
                 {isLangOpen && (
-                  <div
-                    className="absolute top-full mt-2 bg-mainBlue rounded-sm shadow-lg z-50"
-                    style={{ left: "-16px" }}
-                  >
+                  /*
+                   * С семью языками одних кодов мало: «IT» и «TM» не
+                   * каждому говорят, о каком языке речь. Рядом с кодом —
+                   * название языка на нём самом, его узнаёт носитель.
+                   */
+                  <div className="absolute right-0 top-full z-50 mt-2 min-w-44 rounded-sm bg-mainBlue py-1 text-base shadow-lg">
                     {filteredLanguages.map((lang) => (
                       <p
                         key={lang}
+                        lang={localeInfo(lang).intl}
                         onClick={() => {
                           switchLanguage(lang);
                           setIsLangOpen(false);
                         }}
-                        className="px-4 py-2 hover:bg-brick cursor-pointer transition-colors duration-200"
+                        className="flex cursor-pointer items-baseline gap-3 px-4 py-2 transition-colors duration-200 hover:bg-brick"
                       >
-                        {lang.toUpperCase()}
+                        <span className="w-12 shrink-0 font-semibold">
+                          {localeInfo(lang).label}
+                        </span>
+                        <span className="whitespace-nowrap text-white/85">
+                          {localeInfo(lang).native}
+                        </span>
                       </p>
                     ))}
                   </div>
