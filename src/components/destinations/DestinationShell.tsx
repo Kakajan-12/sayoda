@@ -19,6 +19,14 @@ import { plainText } from "@/lib/utils";
 const MOSAIC_MIN = 6;
 
 /**
+ * Категории блога, статьи которых рассказывают не о месте, а о теме:
+ * 4 — «Еда», 5 — «Традиции». У стран без велаятов их снимки (блюдо в
+ * тарелке, узор вышивки) в коллаж не берём — иначе свежие статьи о кухне
+ * вытесняют из шапки страны все её виды.
+ */
+const TOPICAL_CATEGORIES = new Set([4, 5]);
+
+/**
  * Обложка и вкладки направления.
  *
  * Вынесено из макета сегмента [country], потому что визовая страница
@@ -47,13 +55,23 @@ export default async function DestinationShell({
    * Если статей, привязанных к велаяту, хватает на коллаж, берём только их:
    * статьи о кухне, ремёслах и музыке велаята не имеют, и их снимки (блюда,
    * узор вышивки, инструмент на столе) в шапке страны не показывают места.
-   * У стран без велаятов остаются все статьи.
+   * У стран без велаятов берём статьи без тематической категории, а если
+   * их не хватает на коллаж — все.
    */
   const withPhoto = (await getBlogs(destination.id)).filter(
     (blog) => blog.image && blog.slug,
   );
   const placed = withPhoto.filter((blog) => blog.region_id);
-  const photos: MosaicPhoto[] = (placed.length >= MOSAIC_MIN ? placed : withPhoto)
+  const notTopical = withPhoto.filter(
+    (blog) => !blog.blog_cat_id || !TOPICAL_CATEGORIES.has(blog.blog_cat_id),
+  );
+  const pool =
+    placed.length >= MOSAIC_MIN
+      ? placed
+      : notTopical.length >= MOSAIC_MIN
+        ? notTopical
+        : withPhoto;
+  const photos: MosaicPhoto[] = pool
     .slice(0, 12)
     .map((blog) => ({
       href: `/blog/${blog.slug}`,
