@@ -43,9 +43,17 @@ export default async function DestinationShell({
   /*
    * Фото для коллажа — из статей страны о местах. Статья без картинки или
    * без адреса в коллаж не попадает: плитка вела бы в никуда.
+   *
+   * Если статей, привязанных к велаяту, хватает на коллаж, берём только их:
+   * статьи о кухне, ремёслах и музыке велаята не имеют, и их снимки (блюда,
+   * узор вышивки, инструмент на столе) в шапке страны не показывают места.
+   * У стран без велаятов остаются все статьи.
    */
-  const photos: MosaicPhoto[] = (await getBlogs(destination.id))
-    .filter((blog) => blog.image && blog.slug)
+  const withPhoto = (await getBlogs(destination.id)).filter(
+    (blog) => blog.image && blog.slug,
+  );
+  const placed = withPhoto.filter((blog) => blog.region_id);
+  const photos: MosaicPhoto[] = (placed.length >= MOSAIC_MIN ? placed : withPhoto)
     .slice(0, 12)
     .map((blog) => ({
       href: `/blog/${blog.slug}`,
