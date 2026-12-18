@@ -228,6 +228,7 @@
   "TourPerPage": {
     "from": "Da",
     "perPerson": "a persona",
+    "priceOnRequest": "Prezzo su richiesta",
     "available": "Disponibile",
     "category": "Categoria",
     "notes": "Note importanti",

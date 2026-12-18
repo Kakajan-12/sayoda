@@ -228,6 +228,7 @@
   "TourPerPage": {
     "from": "Başlangyç bahasy",
     "perPerson": "adam başyna",
+    "priceOnRequest": "Bahasy sorag boýunça",
     "available": "Elýeterli",
     "category": "Kategoriýa",
     "notes": "Wajyp bellikler",

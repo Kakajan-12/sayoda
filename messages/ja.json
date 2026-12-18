@@ -228,6 +228,7 @@
   "TourPerPage": {
     "from": "料金",
     "perPerson": "1人あたり",
+    "priceOnRequest": "料金はお問い合わせください",
     "available": "予約可",
     "category": "カテゴリー",
     "notes": "重要事項",

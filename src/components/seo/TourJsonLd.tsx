@@ -103,7 +103,7 @@ export default function TourJsonLd({
    * lowPrice говорит ровно то, что написано на странице: дешевле этого не
    * бывает. highPrice не ставим — верхней границы у нас нет.
    */
-  if (tour.price) {
+  if (Number(tour.price) > 0) {
     data.offers = {
       "@type": "AggregateOffer",
       lowPrice: String(tour.price),

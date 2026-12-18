@@ -165,7 +165,7 @@ export default async function TourDepartures({
                           bookable ? "text-brick" : "text-inkMuted"
                         }`}
                       >
-                        {price}$
+                        {Number(price) > 0 ? `${price}$` : t("priceOnRequest")}
                       </span>
 
                       {bookable ? (

@@ -40,15 +40,24 @@ export default function TourBookingCard({
   return (
     <div className="rounded-2xl bg-white p-5 ring-1 ring-sand shadow-xs">
       <div className="flex items-end justify-between gap-3 border-b border-sand pb-4">
-        <span className="leading-tight">
-          <span className="block text-sm text-inkMuted">{t("from")}</span>
-          <span
-            className={`${PoppinFont.className} block text-3xl font-bold text-brick`}
-          >
-            {price}$
+        {/* Цена 0 — цену ещё не назначили; «0$» читалось бы как «бесплатно». */}
+        {Number(price) > 0 ? (
+          <span className="leading-tight">
+            <span className="block text-sm text-inkMuted">{t("from")}</span>
+            <span
+              className={`${PoppinFont.className} block text-3xl font-bold text-brick`}
+            >
+              {price}$
+            </span>
+            <span className="block text-sm text-inkMuted">{t("perPerson")}</span>
           </span>
-          <span className="block text-sm text-inkMuted">{t("perPerson")}</span>
-        </span>
+        ) : (
+          <span
+            className={`${PoppinFont.className} text-xl font-bold leading-tight text-brick`}
+          >
+            {t("priceOnRequest")}
+          </span>
+        )}
 
         {days !== null && (
           <span className="flex shrink-0 items-center gap-1.5 rounded-full bg-tileTint px-3 py-1.5 text-sm font-semibold text-tile">

@@ -112,7 +112,7 @@ export async function generateMetadata({
    * цену следом не приклеиваем: многоточие должно оставаться в конце
    * строки, а не посередине.
    */
-  const priceSuffix = tour.price ? ` From $${tour.price} per person.` : "";
+  const priceSuffix = Number(tour.price) > 0 ? ` From $${tour.price} per person.` : "";
   const body = sentenceExcerpt(
     localizedField(tour, "text", locale),
     160 - priceSuffix.length,

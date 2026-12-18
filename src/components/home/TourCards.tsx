@@ -168,19 +168,27 @@ const TourCards: React.FC<Props> = ({ tours }) => {
 
                 {/* Цена — единственное место на карточке, где работает
                     акцентный кирпичный: он должен вести взгляд к деньгам. */}
-                <span className="shrink-0 text-right leading-tight">
-                  <span className="block text-xs text-inkMuted">
-                    {t("from")}
+                {/* Цена 0 — тур заведён, а цену оператор ещё не назначил:
+                    «0$» читалось бы как «бесплатно». */}
+                {Number(tour.price) > 0 ? (
+                  <span className="shrink-0 text-right leading-tight">
+                    <span className="block text-xs text-inkMuted">
+                      {t("from")}
+                    </span>
+                    <span
+                      className={`${PoppinFont.className} block text-xl font-bold text-brick`}
+                    >
+                      {tour.price}$
+                    </span>
+                    <span className="block text-xs text-inkMuted">
+                      {t("perPerson")}
+                    </span>
                   </span>
-                  <span
-                    className={`${PoppinFont.className} block text-xl font-bold text-brick`}
-                  >
-                    {tour.price}$
+                ) : (
+                  <span className="shrink-0 text-right text-sm font-semibold leading-tight text-brick">
+                    {t("priceOnRequest")}
                   </span>
-                  <span className="block text-xs text-inkMuted">
-                    {t("perPerson")}
-                  </span>
-                </span>
+                )}
               </div>
             </div>
           </Link>

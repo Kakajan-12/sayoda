@@ -228,6 +228,7 @@
   "TourPerPage": {
     "from": "起价",
     "perPerson": "每人",
+    "priceOnRequest": "价格请咨询",
     "available": "可预订",
     "category": "类别",
     "notes": "重要提示",
