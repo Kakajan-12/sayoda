@@ -561,5 +561,22 @@
     "homeTitle": "Siziň bilen kim syýahat eder",
     "homeText": "Aşgabatdan ýerli topar: gidler, menejerler we wiza hünärmenleri. Gürrüň berýän ugurlarymyzy özümiz alyp barýarys.",
     "homeLink": "Ähli topar"
+  },
+  "GuideSuggestions": {
+    "title": "Gide teklipler",
+    "intro": "Biziň bilen syýahat etdiňizmi? Gide nämäniň ajaýyp bolandygyny we nämäni has gowy edip boljakdygyny aýdyň: ýadyňyzda galan hekaýa, wagt ýetmedik duralga, öňünden bilmek isläniňiz. Her bir haty toparymyz okaýar we gide ýetirýär.",
+    "subject": "Mowzuk",
+    "subjectPlaceholder": "Mysal üçin: Hywadaky üçünji gün",
+    "message": "Siziň teklibiňiz",
+    "messagePlaceholder": "Näme halandyňyz we nämäni üýtgederdiňiz?",
+    "name": "Adyňyz",
+    "email": "E-poçta",
+    "optional": "hökman däl",
+    "privacy": "Adyňyzy görkezmän bilersiňiz. Jogap almak isleseňiz, e-poçtaňyzy galdyryň.",
+    "btn": "Gide ibermek",
+    "successTitle": "Sag boluň!",
+    "successMessage": "Teklibiňiz toparymyza ýetirildi. Ol gidlerimize her syýahaty has gowy etmäge kömek edýär.",
+    "close": "Ýapmak",
+    "error": "Haty ibermek başartmady. Gaýtadan synanyşyň ýa-da WhatsApp arkaly ýazyň."
   }
 }

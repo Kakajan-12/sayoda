@@ -564,5 +564,22 @@
     "homeTitle": "Who will travel with you",
     "homeText": "A local team from Ashgabat: guides, managers and visa specialists. We run the routes we tell you about ourselves.",
     "homeLink": "Meet the team"
+  },
+  "GuideSuggestions": {
+    "title": "Suggestions for Our Guides",
+    "intro": "Travelled with us? Tell your guide what was great and what could be better — a story you loved, a stop that felt rushed, something you wish you had been told. Every message is read by our team and passed on to the guide.",
+    "subject": "Topic",
+    "subjectPlaceholder": "For example: Day 3 in Khiva",
+    "message": "Your suggestion",
+    "messagePlaceholder": "What worked well, and what would you change?",
+    "name": "Name",
+    "email": "Email",
+    "optional": "optional",
+    "privacy": "You can stay anonymous. Leave your email only if you would like a reply.",
+    "btn": "Send to the guide",
+    "successTitle": "Thank you!",
+    "successMessage": "Your suggestion has been passed on to our team. It helps our guides make every trip better.",
+    "close": "Close",
+    "error": "The message could not be sent. Please try again or write to us on WhatsApp."
   }
 }

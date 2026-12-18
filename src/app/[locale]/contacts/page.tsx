@@ -8,6 +8,7 @@ import OfficeSwitcher from "@/components/contacts/OfficeSwitcher";
 import {getOffices} from "@/lib/api/contacts";
 import WhatToInclude from "@/components/contacts/WhatToInclude";
 import ContactForm from "@/components/contacts/ContactForm";
+import GuideSuggestionForm from "@/components/contacts/GuideSuggestionForm";
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import {PoppinFont} from "@/components/ui/Fonts";
 import {pageMetadata} from "@/lib/metadata";
@@ -56,9 +57,10 @@ export default async function Page({
     // и страница снова станет динамической. См. корневой макет локали.
     setRequestLocale(locale);
 
-    const [nav, t, offices] = await Promise.all([
+    const [nav, t, guide, offices] = await Promise.all([
         getTranslations({locale, namespace: "Header"}),
         getTranslations({locale, namespace: "ContactUs"}),
+        getTranslations({locale, namespace: "GuideSuggestions"}),
         getOffices(locale),
     ]);
 
@@ -129,6 +131,24 @@ export default async function Page({
                         </div>
 
                     </div>
+                </div>
+            </div>
+
+            {/*
+              Предложения гиду — для тех, кто уже съездил. Стоят после
+              основной формы, а не вместо неё: человеку, который только
+              выбирает тур, они не нужны, и спутать два блока нельзя. Якорь
+              — чтобы после поездки можно было прислать прямую ссылку.
+            */}
+            <div id="guide-suggestions" className="container mx-auto scroll-mt-[180px] px-5 py-10 lg:py-14">
+                <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)] lg:items-start">
+                    <div>
+                        <h2 className={`${PoppinFont.className} text-2xl font-bold text-tile md:text-3xl`}>
+                            {guide("title")}
+                        </h2>
+                        <p className="mt-4 max-w-prose text-mainBlueGray">{guide("intro")}</p>
+                    </div>
+                    <GuideSuggestionForm/>
                 </div>
             </div>
         </section>

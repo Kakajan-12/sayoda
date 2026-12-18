@@ -556,5 +556,22 @@
     "homeTitle": "Chi viaggerà con voi",
     "homeText": "Un team locale di Ashgabat: guide, manager e specialisti dei visti. Gli itinerari di cui vi parliamo li gestiamo noi stessi.",
     "homeLink": "Conoscete il team"
+  },
+  "GuideSuggestions": {
+    "title": "Suggerimenti per le nostre guide",
+    "intro": "Hai viaggiato con noi? Racconta alla tua guida cosa è stato bello e cosa si potrebbe migliorare: una storia che ti è piaciuta, una sosta troppo breve, qualcosa che avresti voluto sapere prima. Ogni messaggio viene letto dal nostro team e passato alla guida.",
+    "subject": "Argomento",
+    "subjectPlaceholder": "Per esempio: il terzo giorno a Khiva",
+    "message": "Il tuo suggerimento",
+    "messagePlaceholder": "Cosa ha funzionato e cosa cambieresti?",
+    "name": "Nome",
+    "email": "Email",
+    "optional": "facoltativo",
+    "privacy": "Puoi restare anonimo. Lascia la tua email solo se desideri una risposta.",
+    "btn": "Invia alla guida",
+    "successTitle": "Grazie!",
+    "successMessage": "Il tuo suggerimento è stato inoltrato al nostro team. Aiuta le nostre guide a migliorare ogni viaggio.",
+    "close": "Chiudi",
+    "error": "Non è stato possibile inviare il messaggio. Riprova o scrivici su WhatsApp."
   }
 }

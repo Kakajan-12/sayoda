@@ -556,5 +556,22 @@
     "homeTitle": "Wer mit Ihnen reist",
     "homeText": "Ein Team vor Ort aus Aschgabat: Reiseleiter, Manager und Visaspezialisten. Die Routen, von denen wir erzählen, führen wir selbst durch.",
     "homeLink": "Das Team kennenlernen"
+  },
+  "GuideSuggestions": {
+    "title": "Anregungen für unsere Guides",
+    "intro": "Mit uns gereist? Sagen Sie Ihrem Guide, was großartig war und was besser sein könnte – eine Geschichte, die Ihnen gefallen hat, ein Halt, der zu kurz war, etwas, das Sie gern vorher gewusst hätten. Jede Nachricht liest unser Team und gibt sie an den Guide weiter.",
+    "subject": "Thema",
+    "subjectPlaceholder": "Zum Beispiel: Tag 3 in Chiwa",
+    "message": "Ihre Anregung",
+    "messagePlaceholder": "Was hat gut funktioniert, und was würden Sie ändern?",
+    "name": "Name",
+    "email": "E-Mail",
+    "optional": "optional",
+    "privacy": "Sie können anonym bleiben. Geben Sie Ihre E-Mail nur an, wenn Sie eine Antwort möchten.",
+    "btn": "An den Guide senden",
+    "successTitle": "Vielen Dank!",
+    "successMessage": "Ihre Anregung wurde an unser Team weitergegeben. Sie hilft unseren Guides, jede Reise besser zu machen.",
+    "close": "Schließen",
+    "error": "Die Nachricht konnte nicht gesendet werden. Bitte versuchen Sie es erneut oder schreiben Sie uns auf WhatsApp."
   }
 }
