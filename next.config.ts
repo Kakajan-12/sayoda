@@ -31,7 +31,8 @@ const securityHeaders = [
       "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://*.tawk.to https://www.googletagmanager.com https://www.google-analytics.com",
       "style-src 'self' 'unsafe-inline' https://*.tawk.to",
       "font-src 'self' data: https://*.tawk.to",
-      "img-src 'self' data: blob: https://api.sayodatravel.com https://*.tawk.to https://www.googletagmanager.com https://www.google-analytics.com",
+      // badge.tourist.com — бейдж партнёра Tourist.com в футере (только картинка)
+      "img-src 'self' data: blob: https://api.sayodatravel.com https://*.tawk.to https://www.googletagmanager.com https://www.google-analytics.com https://badge.tourist.com",
       "connect-src 'self' https://api.sayodatravel.com https://*.tawk.to wss://*.tawk.to https://www.google-analytics.com https://region1.google-analytics.com",
       // карта на странице контактов и окно чата
       "frame-src https://www.google.com https://*.tawk.to",

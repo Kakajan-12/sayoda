@@ -121,6 +121,31 @@ export default async function Footer() {
             )}
 
             <SocialIcons links={contacts.socials} />
+
+            {/*
+              Бейдж партнёра Tourist.com — код с partners.tourist.com/badges.
+              Картинка грузится с их сервера: год «партнёр с …» и прочее они
+              обновляют сами. Обычный <img>, а не next/image — это внешний
+              SVG, оптимизатору с ним делать нечего. Вариант «Featured on»
+              выбран потому, что у остальных в тексте обещание скидок для
+              держателей Tourist Card, а скидок там у нас нет.
+            */}
+            <a
+              href="https://tourist.com/p/100968?s=website"
+              target="_blank"
+              rel="noopener"
+              className="mt-4 self-start opacity-90 transition-opacity duration-300 hover:opacity-100"
+            >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="https://badge.tourist.com/badge/100968.svg?variant=featured&theme=dark&lang=en&v=2"
+                width={167}
+                height={48}
+                alt="Sayoda Travel on Tourist.com — verified partner"
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
           </div>
 
           <div className="footerForCenters">
