@@ -195,11 +195,14 @@ export default async function Page({
     getBlogs(),
   ]);
 
-  // «Дарваза» в описании и программе ведёт на статью о Дарвазе. Один
-  // расстановщик на оба блока: каждое место получает ссылку один раз.
-  const linkPlaces = createPlaceLinker(locale, blogSlugsFor(blogs, locale), {
-    country: tour.destination_id,
-  });
+  // «Дарваза» в описании и программе ведёт на статью о Дарвазе. У описания
+  // и у программы свой расстановщик: программу читают отдельно, и если место
+  // уже стало ссылкой в описании, в своём дне оно оставалось простым текстом —
+  // казалось, что статьи о нём нет. Внутри каждого блока место — одна ссылка.
+  const placeSlugs = blogSlugsFor(blogs, locale);
+  const linkOptions = { country: tour.destination_id };
+  const linkSummary = createPlaceLinker(locale, placeSlugs, linkOptions);
+  const linkPlaces = createPlaceLinker(locale, placeSlugs, linkOptions);
 
   const whatsapp = whatsappHref(
     contacts,
@@ -207,7 +210,7 @@ export default async function Page({
     settings.whatsapp,
   );
 
-  const summary = linkPlaces(localizedField(tour, "text", locale));
+  const summary = linkSummary(localizedField(tour, "text", locale));
   const days = durationDays(localizedField(tour, "duration", locale));
 
   return (
