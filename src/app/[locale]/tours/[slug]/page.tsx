@@ -21,6 +21,7 @@ import TourJsonLd from "@/components/seo/TourJsonLd";
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import {
   durationDays,
+  getBlogs,
   getDepartures,
   getExcludes,
   getHighlights,
@@ -36,6 +37,7 @@ import {
 import { SITE_NAME, alternatesFor } from "@/lib/site";
 import { plainText, sentenceExcerpt } from "@/lib/utils";
 import { routing } from "@/i18n/routing";
+import { blogSlugsFor, createPlaceLinker } from "@/lib/autolink";
 
 // Литерал обязателен: конфиг сегмента разбирается статически.
 export const revalidate = 300;
@@ -180,6 +182,7 @@ export default async function Page({
     photos,
     highlights,
     departures,
+    blogs,
   ] = await Promise.all([
     getContacts(locale),
     getSettings(),
@@ -189,7 +192,12 @@ export default async function Page({
     getTourGallery(tour.id),
     getHighlights(tour.id),
     getDepartures(tour.id),
+    getBlogs(),
   ]);
+
+  // «Дарваза» в описании и программе ведёт на статью о Дарвазе. Один
+  // расстановщик на оба блока: каждое место получает ссылку один раз.
+  const linkPlaces = createPlaceLinker(locale, blogSlugsFor(blogs, locale));
 
   const whatsapp = whatsappHref(
     contacts,
@@ -197,7 +205,7 @@ export default async function Page({
     settings.whatsapp,
   );
 
-  const summary = localizedField(tour, "text", locale);
+  const summary = linkPlaces(localizedField(tour, "text", locale));
   const days = durationDays(localizedField(tour, "duration", locale));
 
   return (
@@ -252,7 +260,7 @@ export default async function Page({
           </section>
         )}
 
-        <TourItinerary days={itinerary} locale={locale} />
+        <TourItinerary days={itinerary} locale={locale} linkPlaces={linkPlaces} />
 
         <TourVideo url={tour.video_url} tourTitle={tourTitle} locale={locale} />
       </TourHero>

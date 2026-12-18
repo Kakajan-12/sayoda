@@ -22,6 +22,7 @@ import { destField, getDestinations } from "@/lib/api/destinations";
 import { SITE_NAME, alternatesFor } from "@/lib/site";
 import { excerpt, plainText } from "@/lib/utils";
 import { routing } from "@/i18n/routing";
+import { blogSlugsFor, createPlaceLinker } from "@/lib/autolink";
 
 // Литерал обязателен: конфиг сегмента разбирается статически.
 export const revalidate = 300;
@@ -118,10 +119,11 @@ export default async function Page({
    * искать по справочникам: выдача одной статьи их не джойнит — отдаёт
    * только destination_id и blog_cat_id.
    */
-  const [photos, destinations, categories] = await Promise.all([
+  const [photos, destinations, categories, allBlogs] = await Promise.all([
     getBlogGallery(blog.id),
     getDestinations(),
     getBlogCategories(),
+    getBlogs(),
   ]);
 
   const country = blog.destination_id
@@ -142,8 +144,14 @@ export default async function Page({
       )
     : "";
 
+  // Упоминания других мест ведут на их статьи — не больше восьми ссылок,
+  // чтобы текст не превратился в оглавление блога. См. lib/autolink.
+  const linkPlaces = createPlaceLinker(locale, blogSlugsFor(allBlogs, locale), {
+    exclude: blog.slug,
+    max: 8,
+  });
   const text =
-    localizedField(blog, "text", locale) || tc("noText");
+    linkPlaces(localizedField(blog, "text", locale)) || tc("noText");
 
   return (
     <div>

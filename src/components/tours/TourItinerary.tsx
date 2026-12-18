@@ -40,9 +40,12 @@ export function stripDayPrefix(title: string): string {
 export default async function TourItinerary({
   days,
   locale,
+  linkPlaces = (html) => html,
 }: {
   days: ItineraryDay[];
   locale: string;
+  /** Ссылки на статьи о местах в тексте дня (lib/autolink). */
+  linkPlaces?: (html: string) => string;
 }) {
   if (!days.length) return null;
 
@@ -62,7 +65,7 @@ export default async function TourItinerary({
           const title = stripDayPrefix(
             plainText(localizedField(day, "title", locale)),
           );
-          const text = localizedField(day, "text", locale);
+          const text = linkPlaces(localizedField(day, "text", locale));
 
           return (
             <li key={day.id}>
