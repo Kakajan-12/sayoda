@@ -16,6 +16,17 @@
  */
 export type PlaceNames = Partial<Record<"en" | "ru" | "tk" | "de" | "it" | "zh" | "ja", string[]>>;
 
+/**
+ * Места с общими названиями: «Национальный музей» и «Русский базар» есть
+ * не только в Ашхабаде. Такие статьи получают ссылку только из текстов о
+ * той же стране (id направления).
+ */
+export const PLACE_COUNTRY: Record<string, number> = {
+  "the-national-museum-of-turkmenistan-in-ashgabat": 1,
+  "the-russian-bazaar-ashgabat-s-central-market": 1,
+  "turkmen-carpet-weaving-a-rich-heritage-of-millennia": 1,
+};
+
 export const PLACE_LINKS: Record<string, PlaceNames> = {
   "konye-urgench-the-ancient-city-of-the-silk-road": {
     en: ["Kunya[- ]Urgench", "Konye[- ]Urgench", "Köneürgenç", "Kunya[- ]Urgench"],
@@ -89,11 +100,152 @@ export const PLACE_LINKS: Record<string, PlaceNames> = {
     ja: ["バドヒズ"],
   },
   "koytendag-the-mountain-wonder-of-eastern-turkmenistan": {
-    en: ["Koytendag", "Kugitang"],
-    ru: ["Койтендаг\\p{L}{0,2}", "Кугитанг\\p{L}{0,2}"],
-    tk: ["Köýtendag\\p{L}*"],
-    zh: ["科伊滕达格", "柯伊坦达格"],
-    ja: ["コイテンダグ"],
+    // Плато динозавров, Кайнар-Баба, Умбар-Дере и Кырк-Гыз описаны в этой же статье.
+    en: ["Koytendag", "Kugitang", "Dinosaur Plateau", "Ka[iy]nar[- ]Baba", "Umbar[- ]Dere", "Kyrk[- ]Gyz"],
+    de: ["Dinosaurierplateau"],
+    it: ["altopiano dei dinosauri"],
+    ru: ["Койтендаг\\p{L}{0,2}", "Кугитанг\\p{L}{0,2}", "[Пп]лато динозавров", "Кайнар-Баб\\p{L}{1,2}", "Умбар-Дере", "Кырк-Гыз"],
+    tk: ["Köýtendag\\p{L}*", "[Dd]inozawr platosy\\p{L}*"],
+    zh: ["科伊滕达格", "柯伊坦达格", "恐龙高原"],
+    ja: ["コイテンダグ", "恐竜高原"],
+  },
+  "turkmen-carpet-weaving-a-rich-heritage-of-millennia": {
+    en: ["Carpet Museum"],
+    de: ["Teppichmuseum"],
+    it: ["Museo del Tappeto"],
+    ru: ["[Мм]узе\\p{L}+ (?:туркменского )?ковра"],
+    tk: ["Haly muzeý\\p{L}*"],
+    zh: ["地毯博物馆"],
+    ja: ["絨毯博物館"],
+  },
+  "turkmenabat-the-city-on-the-amu-darya": {
+    en: ["T[uü]rkmenabat", "Turkmenabad", "Chardzhou"],
+    ru: ["Туркменабат\\p{L}{0,2}", "Чарджоу"],
+    tk: ["Türkmenabat\\p{L}*", "Çärjew\\p{L}*"],
+    zh: ["土库曼纳巴德"],
+    ja: ["トルクメナバート"],
+  },
+  "dashoguz-the-northern-gateway-of-turkmenistan": {
+    en: ["Dashoguz", "Daşoguz", "Dashhowuz"],
+    ru: ["Дашогуз\\p{L}{0,2}"],
+    tk: ["Daşoguz\\p{L}*"],
+    zh: ["达绍古兹"],
+    ja: ["ダショグズ"],
+  },
+  "balkanabat-the-oil-town-under-the-balkan-mountains": {
+    en: ["Balkanabat"],
+    ru: ["Балканабат\\p{L}{0,2}"],
+    tk: ["Balkanabat\\p{L}*"],
+    zh: ["巴尔坎纳巴德"],
+    ja: ["バルカナバート"],
+  },
+  "gypjak-mosque-the-great-mosque-outside-ashgabat": {
+    en: ["Gypjak", "Gypchak", "Kipchak", "Türkmenbaşy Ruhy"],
+    ru: ["Гыпджак\\p{L}{0,2}", "Гыпчак\\p{L}{0,2}", "Кипчак\\p{L}{0,2}"],
+    tk: ["Gypjak\\p{L}*"],
+    zh: ["格普贾克"],
+    ja: ["ギプジャク"],
+  },
+  "the-national-museum-of-turkmenistan-in-ashgabat": {
+    en: ["National Museum(?: of History)?(?: of Turkmenistan)?"],
+    de: ["Nationalmuseum\\p{L}*"],
+    it: ["Museo Nazionale"],
+    ru: ["Национальн\\p{L}+ (?:историческ\\p{L}+ )?музе\\p{L}+"],
+    tk: ["Milli (?:taryhy )?muzeý\\p{L}*"],
+    zh: ["国家(?:历史)?博物馆"],
+    ja: ["国立(?:歴史)?博物館"],
+  },
+  "syunt-hasardag-the-wild-orchards-of-the-western-kopetdag": {
+    en: ["Syunt[- ]Hasardag", "Hasardag"],
+    ru: ["Сюнт-Хасардаг\\p{L}{0,2}", "Хасардаг\\p{L}{0,2}"],
+    tk: ["Sünt[- ]Hasardag\\p{L}*"],
+    zh: ["孙特-?哈萨尔达格"],
+    ja: ["スュント・ハサルダグ", "ハサルダグ"],
+  },
+  "the-russian-bazaar-ashgabat-s-central-market": {
+    en: ["Russian [Bb]azaar", "Gulistan [Bb]azaar", "Gülistan"],
+    de: ["Russischen? Basar\\p{L}*"],
+    it: ["Bazar Russo"],
+    ru: ["Русск\\p{L}+ базар\\p{L}*", "Гулистан\\p{L}*"],
+    tk: ["Rus bazar\\p{L}*", "Gülistan\\p{L}*"],
+    zh: ["俄罗斯巴扎", "古利斯坦"],
+    ja: ["ロシアン・バザール", "グリスタン"],
+  },
+  "crossing-between-turkmenistan-and-uzbekistan-shavat-and-farap": {
+    en: ["Shavat", "Farap"],
+    de: ["Schawat"],
+    ru: ["Шават\\p{L}{0,2}", "Фарап\\p{L}{0,2}"],
+    tk: ["Şabat\\p{L}*", "Farap\\p{L}*"],
+    zh: ["沙瓦特", "法拉普"],
+    ja: ["シャヴァト", "ファラプ"],
+  },
+  "nukus-and-the-savitsky-museum": {
+    en: ["Nukus", "Savitsky"],
+    de: ["Sawizki"],
+    ru: ["Нукус\\p{L}{0,2}", "Савицк\\p{L}+"],
+    tk: ["Nökis\\p{L}*"],
+    zh: ["努库斯", "萨维茨基"],
+    ja: ["ヌクス", "サヴィツキー"],
+  },
+  "ayaz-kala-and-toprak-kala-the-desert-fortresses-of-khorezm": {
+    en: ["Ayaz[- ]Kala", "Toprak[- ]Kala", "Elliq[- ]Qala"],
+    ru: ["Аяз-Кал\\p{L}{1,2}", "Топрак-Кал\\p{L}{1,2}"],
+    tk: ["Aýazgala\\p{L}*", "Toprakgala\\p{L}*"],
+    zh: ["阿亚兹卡拉", "托普拉克卡拉"],
+    ja: ["アヤズ・カラ", "トプラク・カラ"],
+  },
+  "almaty-the-green-city-under-the-mountains": {
+    en: ["Almaty", "Medeu", "Kok[- ]Tobe"],
+    ru: ["Алматы", "Медеу", "Кок-Тобе"],
+    tk: ["Almaty\\p{L}*"],
+    zh: ["阿拉木图"],
+    ja: ["アルマトイ"],
+  },
+  "bishkek-the-capital-of-kyrgyzstan": {
+    en: ["Bishkek"],
+    de: ["Bischkek"],
+    ru: ["Бишкек\\p{L}{0,2}"],
+    tk: ["Bişkek\\p{L}*"],
+    zh: ["比什凯克"],
+    ja: ["ビシュケク"],
+  },
+  "karakol-a-mountain-town-at-the-east-end-of-issyk-kul": {
+    en: ["Karakol"],
+    ru: ["Каракол\\p{L}{0,2}"],
+    tk: ["Karakol\\p{L}*"],
+    zh: ["卡拉科尔"],
+    ja: ["カラコル"],
+  },
+  "khorog-the-capital-of-the-pamirs": {
+    en: ["Khorog"],
+    de: ["Chorog"],
+    ru: ["Хорог\\p{L}{0,2}"],
+    tk: ["Horog\\p{L}*"],
+    zh: ["霍罗格"],
+    ja: ["ホログ"],
+  },
+  "kalai-khum-a-stop-on-the-panj-river": {
+    en: ["Kalai[- ]Khumb?", "Qal'?ai[- ]Khumb?"],
+    de: ["Kalai Chumb"],
+    ru: ["Калай-Хумб\\p{L}{0,2}", "Калаи-Хумб\\p{L}{0,2}"],
+    tk: ["Kalaý-Humb\\p{L}*"],
+    zh: ["卡莱洪布"],
+    ja: ["カライ・フンブ"],
+  },
+  "nurek-the-turquoise-tajik-sea": {
+    en: ["Nurek", "Norak", "Tajik Sea"],
+    ru: ["Нурек\\p{L}{0,2}", "Нурекск\\p{L}+", "Таджикск\\p{L}+ мор\\p{L}+"],
+    tk: ["Nurek\\p{L}*"],
+    zh: ["努列克"],
+    ja: ["ヌレク"],
+  },
+  "penjikent-the-sogdian-city-near-samarkand": {
+    en: ["Penjikent", "Panjakent", "Panjikent"],
+    de: ["Pandschakent"],
+    ru: ["Пенджикент\\p{L}{0,2}"],
+    tk: ["Penjikent\\p{L}*"],
+    zh: ["彭吉肯特"],
+    ja: ["パンジケント"],
   },
   "issyk-kul-the-lake-that-never-freezes": {
     en: ["Issyk[- ]Kul", "Ysyk[- ]K[öo]l"],

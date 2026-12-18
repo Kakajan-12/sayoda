@@ -149,6 +149,7 @@ export default async function Page({
   const linkPlaces = createPlaceLinker(locale, blogSlugsFor(allBlogs, locale), {
     exclude: blog.slug,
     max: 8,
+    country: blog.destination_id,
   });
   const text =
     linkPlaces(localizedField(blog, "text", locale)) || tc("noText");

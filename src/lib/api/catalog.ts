@@ -50,6 +50,8 @@ export interface Tour {
   lang_en: string;
   lang_ru: string;
   price: number;
+  /** Страна тура — id направления. */
+  destination_id?: number | null;
   map?: string;
   /**
    * Встроенная карта Google My Maps: маршрут рисуют вручную и вставляют

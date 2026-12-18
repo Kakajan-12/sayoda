@@ -1,4 +1,4 @@
-import { PLACE_LINKS, type PlaceNames } from "@/lib/placeLinks";
+import { PLACE_COUNTRY, PLACE_LINKS, type PlaceNames } from "@/lib/placeLinks";
 
 /**
  * Ссылки на статьи о местах прямо в тексте: «Дарваза» в программе тура
@@ -39,17 +39,25 @@ export type Linker = (html: string) => string;
  * @param available слаги статей, которые есть на сайте на этом языке
  * @param exclude   слаг текущей статьи — на саму себя не ссылаемся
  * @param max       предел ссылок на страницу
+ * @param country   страна текста: места с общим названием (PLACE_COUNTRY)
+ *                  получают ссылку только из текстов о своей стране
  */
 export function createPlaceLinker(
   locale: string,
   available: Iterable<string>,
-  { exclude, max = Infinity }: { exclude?: string; max?: number } = {},
+  {
+    exclude,
+    max = Infinity,
+    country,
+  }: { exclude?: string; max?: number; country?: number | null } = {},
 ): Linker {
   const slugs = new Set(available);
   const byPattern: { source: string; entry: Entry }[] = [];
 
   for (const [slug, names] of Object.entries(PLACE_LINKS)) {
     if (slug === exclude || !slugs.has(slug)) continue;
+    const only = PLACE_COUNTRY[slug];
+    if (only && country !== only) continue;
     const entry = { href: `/${locale}/blog/${slug}` };
     for (const source of namesFor(names, locale)) byPattern.push({ source, entry });
   }

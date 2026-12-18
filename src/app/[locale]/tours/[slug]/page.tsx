@@ -197,7 +197,9 @@ export default async function Page({
 
   // «Дарваза» в описании и программе ведёт на статью о Дарвазе. Один
   // расстановщик на оба блока: каждое место получает ссылку один раз.
-  const linkPlaces = createPlaceLinker(locale, blogSlugsFor(blogs, locale));
+  const linkPlaces = createPlaceLinker(locale, blogSlugsFor(blogs, locale), {
+    country: tour.destination_id,
+  });
 
   const whatsapp = whatsappHref(
     contacts,
