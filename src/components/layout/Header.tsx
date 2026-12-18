@@ -477,14 +477,50 @@ export default function Header({ countries = [] }: { countries?: HeaderCountry[]
               </div>
             </div>
 
-            {/* BURGER MENU BUTTON */}
-            <div className="flex md:hidden">
-              <button
-                onClick={() => dispatch(makeToggle())}
-                className="px-4 py-2 z-50 relative text-white rounded-sm"
+            <div className="flex items-center lg:ml-6">
+              {/*
+                Щит Tourist.com — знак доверия, который должен быть виден
+                всегда: до подвала, где стоит второй бейдж, многие не
+                доходят, особенно с телефона. Шапка липкая, поэтому щит
+                остаётся на экране при прокрутке. Код — с
+                partners.tourist.com/badges, картинку отдаёт их сервер
+                (в CSP img-src для этого есть badge.tourist.com).
+
+                Высота 48/56 px укладывается в строку шапки (64/80), не
+                меняя её: от высоты шапки отсчитываются липкие панели и
+                якоря. Год и «Verified partner» на таком размере читаются.
+
+                На ширине 768–1023 щита в шапке нет: меню там и так впритык,
+                и лишние 60 px переносили «Travel Guides», «About Us» и
+                «Contact Us» на вторую строку. На телефоне меню свёрнуто в
+                бургер, на широком экране место есть.
+              */}
+              <a
+                href="https://tourist.com/p/100968?s=website"
+                target="_blank"
+                rel="noopener"
+                className="flex shrink-0 transition-transform duration-300 hover:scale-105 md:hidden lg:flex"
               >
-                <RxHamburgerMenu className="w-6 h-6 text-white" />
-              </button>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="https://badge.tourist.com/badge/100968.svg?variant=award&theme=light&msg=discount&lang=en&v=2"
+                  width={132}
+                  height={156}
+                  alt="Tourist Friendly – verified partner on Tourist.com"
+                  className="h-12 w-auto sm:h-14"
+                  decoding="async"
+                />
+              </a>
+
+              {/* BURGER MENU BUTTON */}
+              <div className="flex md:hidden">
+                <button
+                  onClick={() => dispatch(makeToggle())}
+                  className="px-4 py-2 z-50 relative text-white rounded-sm"
+                >
+                  <RxHamburgerMenu className="w-6 h-6 text-white" />
+                </button>
+              </div>
             </div>
           </div>
         </div>
