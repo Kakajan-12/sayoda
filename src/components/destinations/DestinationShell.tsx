@@ -11,20 +11,13 @@ import { Link } from "@/i18n/navigation";
 import { getTranslations } from "next-intl/server";
 import { getBlogs, localizedField, mediaUrl } from "@/lib/api/catalog";
 import { plainText } from "@/lib/utils";
+import { isPlaceArticle } from "@/lib/blogCategories";
 
 /**
  * С какого числа фото страна получает коллаж вместо одного снимка.
  * Меньше — коллаж выходит из двух-трёх столбцов и смотрится недоделанным.
  */
 const MOSAIC_MIN = 6;
-
-/**
- * Категории блога, статьи которых рассказывают не о месте, а о теме:
- * 4 — «Еда», 5 — «Традиции». У стран без велаятов их снимки (блюдо в
- * тарелке, узор вышивки) в коллаж не берём — иначе свежие статьи о кухне
- * вытесняют из шапки страны все её виды.
- */
-const TOPICAL_CATEGORIES = new Set([4, 5]);
 
 /**
  * Обложка и вкладки направления.
@@ -62,9 +55,7 @@ export default async function DestinationShell({
     (blog) => blog.image && blog.slug,
   );
   const placed = withPhoto.filter((blog) => blog.region_id);
-  const notTopical = withPhoto.filter(
-    (blog) => !blog.blog_cat_id || !TOPICAL_CATEGORIES.has(blog.blog_cat_id),
-  );
+  const notTopical = withPhoto.filter(isPlaceArticle);
   const pool =
     placed.length >= MOSAIC_MIN
       ? placed

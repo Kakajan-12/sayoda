@@ -4,6 +4,7 @@ import BlogCard from "@/components/blog/BlogCard";
 import GeneralInfoSidebar from "@/components/destinations/GeneralInfoSidebar";
 import { getBlogs, type Blog } from "@/lib/api/catalog";
 import { getRegions, regionName } from "@/lib/api/regions";
+import { isPlaceArticle } from "@/lib/blogCategories";
 
 /**
  * Статьи о стране на вкладке «Достопримечательности» — по регионам.
@@ -50,10 +51,13 @@ export default async function DestinationSights({
   /** Что показать, когда своих статей у страны нет. */
   emptyLabel: string;
 }) {
-  const [blogs, regions] = await Promise.all([
+  const [allBlogs, regions] = await Promise.all([
     getBlogs(destinationId),
     getRegions(destinationId),
   ]);
+  // Статьи о кухне и традициях — не места: в «Других местах» рядом с
+  // крепостями и каньонами им не место. См. lib/blogCategories.
+  const blogs = allBlogs.filter(isPlaceArticle);
 
   if (!blogs.length) {
     return <p className="text-center py-10 text-gray-500">{emptyLabel}</p>;
